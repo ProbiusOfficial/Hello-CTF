@@ -1,29 +1,5 @@
 [
     {
-        "比赛名称": "CyberNSK2027-Qualifier",
-        "比赛时间": "2026-11-28 17:00:00 - 2026-11-29 05:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3489.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://quals.sslctf.ru/",
-        "比赛标志": "https://ctftime.org/media/events/photo_2024-09-18_12-55-46_4.jpg",
-        "比赛权重": "0",
-        "赛事主办": "siberiansecurityleague (https://ctftime.org/team/425775)",
-        "比赛ID": "1525",
-        "比赛状态": "oncoming"
-    },
-    {
-        "比赛名称": "Black Hat India 2026 Official CTF",
-        "比赛时间": "2026-11-28 22:00:00 - 2026-11-29 22:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3510.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.blackhat-india.com/",
-        "比赛标志": "",
-        "比赛权重": "0.00",
-        "赛事主办": "CTF7 (https://ctftime.org/team/445464)",
-        "比赛ID": "1713",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "BlackHat MEA CTF Final 2026",
         "比赛时间": "2026-12-01 23:14:59 - 2026-12-03 23:14:59 UTC+8",
         "添加日历": "https://ctftime.org/event/3386.ics",
@@ -196,7 +172,7 @@
         "比赛时间": "2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3511.ics",
         "比赛形式": "Jeopardy",
-        "比赛链接": "https://0xv01d-ctf.xyz/",
+        "比赛链接": "https://voidteamjo.com/",
         "比赛标志": "https://ctftime.org/media/events/Neon_CTF_Qualifiers__The_Final_Exploit.png",
         "比赛权重": "0.00",
         "赛事主办": "OxV01D (https://ctftime.org/team/427687)",
@@ -276,28 +252,28 @@
         "比赛状态": "nowrunning"
     },
     {
-        "比赛名称": "N0v4CTF 2026",
-        "比赛时间": "2026-11-28 01:00:00 - 2026-11-29 01:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3512.ics",
+        "比赛名称": "Black Hat India 2026 Official CTF",
+        "比赛时间": "2026-11-28 22:00:00 - 2026-11-29 22:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3510.ics",
         "比赛形式": "Jeopardy",
-        "比赛链接": "https://n0v4ctf.devs.surf/",
-        "比赛标志": "https://ctftime.org/media/events/7b7122f8-2612-4678-b769-2d5ef3630813.png",
+        "比赛链接": "https://ctf.blackhat-india.com/",
+        "比赛标志": "",
         "比赛权重": "0",
-        "赛事主办": "NovaRun (https://ctftime.org/team/435904)",
-        "比赛ID": "1771",
+        "赛事主办": "CTF7 (https://ctftime.org/team/445464)",
+        "比赛ID": "1713",
         "比赛状态": "nowrunning"
     },
     {
-        "比赛名称": "LakeCTF Quals 26-27",
-        "比赛时间": "2026-11-28 02:00:00 - 2026-11-29 02:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3474.ics",
+        "比赛名称": "CyberNSK2027-Qualifier",
+        "比赛时间": "2026-11-28 17:00:00 - 2026-11-29 05:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3489.ics",
         "比赛形式": "Jeopardy",
-        "比赛链接": "https://lakectf.epfl.ch/",
-        "比赛标志": "",
-        "比赛权重": "45.76",
-        "赛事主办": "polygl0ts (https://ctftime.org/team/53791)",
-        "比赛ID": "818",
-        "比赛状态": "nowrunning"
+        "比赛链接": "https://quals.sslctf.ru/",
+        "比赛标志": "https://ctftime.org/media/events/photo_2024-09-18_12-55-46_4.jpg",
+        "比赛权重": "0",
+        "赛事主办": "siberiansecurityleague (https://ctftime.org/team/425775)",
+        "比赛ID": "1525",
+        "比赛状态": "past"
     },
     {
         "比赛名称": "L3m0n CTF 2026 (Quals)",
@@ -309,7 +285,31 @@
         "比赛权重": "0",
         "赛事主办": "L3m0n CTF (https://ctftime.org/team/417627)",
         "比赛ID": "1468",
-        "比赛状态": "nowrunning"
+        "比赛状态": "past"
+    },
+    {
+        "比赛名称": "LakeCTF Quals 26-27",
+        "比赛时间": "2026-11-28 02:00:00 - 2026-11-29 02:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3474.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://lakectf.epfl.ch/",
+        "比赛标志": "",
+        "比赛权重": "45.76",
+        "赛事主办": "polygl0ts (https://ctftime.org/team/53791)",
+        "比赛ID": "818",
+        "比赛状态": "past"
+    },
+    {
+        "比赛名称": "N0v4CTF 2026",
+        "比赛时间": "2026-11-28 01:00:00 - 2026-11-29 01:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3512.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://n0v4ctf.devs.surf/",
+        "比赛标志": "https://ctftime.org/media/events/7b7122f8-2612-4678-b769-2d5ef3630813.png",
+        "比赛权重": "0",
+        "赛事主办": "NovaRun (https://ctftime.org/team/435904)",
+        "比赛ID": "1771",
+        "比赛状态": "past"
     },
     {
         "比赛名称": "RedReaper CTF",
@@ -366,7 +366,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "http://ctf.hscyber.org/",
         "比赛标志": "https://ctftime.org/media/events/logo_137.png",
-        "比赛权重": "0",
+        "比赛权重": "25.00",
         "赛事主办": "HSCC (https://ctftime.org/team/446734)",
         "比赛ID": "1683",
         "比赛状态": "past"
@@ -1461,54 +1461,6 @@
         "比赛权重": "24.66",
         "赛事主办": "Brunnerne (https://ctftime.org/team/155032)",
         "比赛ID": "1341",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "CTFZone 2026",
-        "比赛时间": "2026-08-19 16:00:00 - 2026-08-20 00:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3402.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://board.ctfz.zone/",
-        "比赛标志": "https://ctftime.org/media/events/logo_ctf.png",
-        "比赛权重": "0",
-        "赛事主办": "BIZone (https://ctftime.org/team/32190)",
-        "比赛ID": "201",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "0xV01D CTF 2026 V2",
-        "比赛时间": "2026-08-15 15:30:00 - 2026-08-16 15:30:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3387.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://0xv01d-ctf.xyz/",
-        "比赛标志": "",
-        "比赛权重": "25.00",
-        "赛事主办": "OxV01D (https://ctftime.org/team/427687)",
-        "比赛ID": "1587",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "Trace Athena OSINT CTF",
-        "比赛时间": "2026-08-15 11:30:00 - 2026-08-16 02:30:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3391.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://trace.athena-ctf.com/",
-        "比赛标志": "https://ctftime.org/media/events/logo_19.jpg",
-        "比赛权重": "0",
-        "赛事主办": "Athena-CTF (https://ctftime.org/team/438608)",
-        "比赛ID": "1670",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "THJCC CTF 2026 summer",
-        "比赛时间": "2026-08-15 08:00:01 - 2026-08-16 20:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3343.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf2026-sum.thjcc.org/",
-        "比赛标志": "",
-        "比赛权重": "0.00",
-        "赛事主办": "CakeisTheFake (https://ctftime.org/team/276544)",
-        "比赛ID": "1115",
         "比赛状态": "past"
     }
 ]
