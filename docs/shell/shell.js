@@ -211,6 +211,55 @@
     document.addEventListener("keydown", e => { if (e.key === "Escape") feedPanel.hidden = true; });
   }
 
+  /* ---------- 公告弹窗 ---------- */
+  function mountNotice() {
+    const KEY = "hc-notice-2026-11-29-fixes";
+    let seen = false;
+    try { seen = localStorage.getItem(KEY) === "1"; } catch (e) {}
+    if (seen || document.getElementById("hcNoticeMask")) return;
+
+    const mask = document.createElement("div");
+    mask.className = "notice-mask";
+    mask.id = "hcNoticeMask";
+    mask.setAttribute("role", "dialog");
+    mask.setAttribute("aria-modal", "true");
+    mask.setAttribute("aria-labelledby", "hcNoticeTitle");
+    mask.innerHTML =
+      '<div class="notice-card">' +
+        '<div class="notice-kicker">SITE UPDATE · 修复上线</div>' +
+        '<h2 class="notice-title" id="hcNoticeTitle">近期反馈已修复</h2>' +
+        '<div class="notice-date">2026-11-29</div>' +
+        '<ul class="notice-list">' +
+          "<li>修复全站数学公式不渲染的问题（古典密码等页面）</li>" +
+          "<li>移除 51.LA 统计脚本，处理手机端偶发跳转外站</li>" +
+          "<li>更新 Kali 安装 Docker 的过时命令（apt-key 已移除）</li>" +
+          "<li>补全 RAR5 伪加密结构说明，修正文档错别字</li>" +
+          "<li>补充 CTF-OS 虚拟机默认密码：<code>hello-ctf.com</code></li>" +
+          "<li>KaTeX、Mermaid 等资源与字体切换到国内源，改善访问速度</li>" +
+        "</ul>" +
+        '<div class="notice-actions">' +
+          '<a class="notice-link" href="/sidebar/feedback.html">继续反馈 →</a>' +
+          '<button class="notice-ok" type="button">知道了</button>' +
+        "</div>" +
+      "</div>";
+
+    const ok = mask.querySelector(".notice-ok");
+    function close() {
+      try { localStorage.setItem(KEY, "1"); } catch (e) {}
+      document.body.style.overflow = "";
+      mask.remove();
+      document.removeEventListener("keydown", onKey);
+    }
+    function onKey(e) { if (e.key === "Escape") close(); }
+
+    ok.addEventListener("click", close);
+    mask.addEventListener("click", e => { if (e.target === mask) close(); });
+    document.addEventListener("keydown", onKey);
+    document.body.appendChild(mask);
+    document.body.style.overflow = "hidden";
+    ok.focus();
+  }
+
   /* ---------- 挂载入口 ---------- */
   /* 注入全站反馈小喇叭（右下角），自身防重 */
   function loadFeedbackWidget() {
@@ -238,6 +287,7 @@
       injectIcons();
       loadFeedbackWidget();
       document.body.classList.add("shell-mounted");
+      mountNotice();
     },
     /* 仅项目动态面板：挂到页面里已有的按钮上（mkdocs 文档页头部用） */
     mountFeed(toggleSel) {

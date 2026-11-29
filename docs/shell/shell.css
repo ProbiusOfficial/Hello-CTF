@@ -193,3 +193,61 @@ body.rail .feed-panel { left: 82px; }
   body.rail .nav-item:hover::after { display: none; }
   .feed-panel { left: 12px; right: 12px; width: auto; }
 }
+
+/* ===================== 公告弹窗 ===================== */
+.notice-mask {
+  position: fixed; inset: 0; z-index: 10000;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px; background: rgba(15, 23, 42, .48);
+  backdrop-filter: blur(3px);
+}
+.notice-mask[hidden] { display: none; }
+.notice-card {
+  width: min(470px, 100%); max-height: min(82vh, 640px); overflow: auto;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 18px;
+  box-shadow: 0 24px 60px -20px rgba(15, 23, 42, .45);
+  padding: 24px 24px 20px;
+}
+.notice-kicker {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em;
+  color: var(--accent); text-transform: uppercase;
+}
+.notice-title {
+  margin: 7px 0 4px; font-size: 21px; font-weight: 800; letter-spacing: -.02em;
+}
+.notice-date { font-size: 12px; color: var(--ink-3); font-family: var(--mono); }
+.notice-list {
+  margin: 16px 0 0; padding: 0; list-style: none;
+  display: grid; gap: 9px;
+}
+.notice-list li {
+  position: relative; padding-left: 18px;
+  font-size: 13.5px; line-height: 1.65; color: var(--ink-2);
+}
+.notice-list li::before {
+  content: ""; position: absolute; left: 2px; top: .66em;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
+}
+.notice-list code {
+  font-family: var(--mono); font-size: 12.5px;
+  background: var(--wash); border: 1px solid var(--line);
+  border-radius: 5px; padding: 1px 5px;
+}
+.notice-actions {
+  display: flex; align-items: center; justify-content: flex-end;
+  gap: 14px; margin-top: 20px;
+}
+.notice-link { font-size: 12.5px; color: var(--ink-3); text-decoration: none; }
+.notice-link:hover { color: var(--accent); }
+.notice-ok {
+  font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+  background: var(--accent); color: #fff; border: none;
+  border-radius: 9px; padding: 9px 20px;
+}
+.notice-ok:hover { filter: brightness(1.06); }
+
+@media (max-width: 520px) {
+  .notice-card { padding: 20px 18px 16px; border-radius: 16px; }
+  .notice-title { font-size: 19px; }
+}
