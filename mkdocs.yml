@@ -157,14 +157,10 @@ extra_javascript:
 #   - https://polyfill.io/v3/polyfill.min.js?features=es6
 #   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
-# ----- katex -----
+# ----- katex（npmmirror：阿里云维护的国内 npm 镜像） -----
   - javascripts/katex.js 
-  # - https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.js  
-  - https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js
-  - https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js
-
-# ----- 页面统计 -----
-  - javascripts/statis.js
+  - https://registry.npmmirror.com/katex/0.16.8/files/dist/katex.min.js
+  - https://registry.npmmirror.com/katex/0.16.8/files/dist/contrib/auto-render.min.js
 
 # ----- other -----
   - javascripts/FullCalendar.js
@@ -172,9 +168,8 @@ extra_javascript:
 
 
 extra_css:
-# ----- katex -----
-  # - https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.7/katex.min.css
-  - https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css
+# ----- katex（npmmirror：阿里云维护的国内 npm 镜像） -----
+  - https://registry.npmmirror.com/katex/0.16.8/files/dist/katex.min.css
 
 # ----- other -----
   - stylesheets/extra.css

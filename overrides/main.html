@@ -59,10 +59,10 @@
   <meta name="description" content="{{ config.site_description }}">
   <link rel="icon" href="{{ 'assets/images/favicon.png' | url }}">
 
-  <!-- 字体（与首页同源） -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <!-- 字体：使用 Google Fonts 官方国内域名，避免 fonts.googleapis.com 在境内不可达 -->
+  <link rel="preconnect" href="https://fonts.googleapis.cn">
+  <link rel="preconnect" href="https://fonts.gstatic.cn" crossorigin>
+  <link href="https://fonts.googleapis.cn/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
 
   <!-- material 文章排版 CSS（pin 9.7.7 的 hash 文件名，升级主题时同步更新） -->
   <link rel="stylesheet" href="{{ 'assets/stylesheets/main.ec1eaa64.min.css' | url }}">
@@ -148,8 +148,8 @@
     {{ script | script_tag }}
   {% endfor %}
 
-  <!-- mermaid（material bundle 移除后自行加载） -->
-  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <!-- mermaid（material bundle 移除后自行加载，走 npmmirror） -->
+  <script src="https://registry.npmmirror.com/mermaid/10.9.5/files/dist/mermaid.min.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", function () {
       if (!window.mermaid) return;

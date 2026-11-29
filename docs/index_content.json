@@ -1,8 +1,8 @@
 {
-  "announcement": "持续更新中，有问题欢迎各位使用右下角小喇叭进行反馈w",
+  "announcement": "view了一批留言 并完成了修复w\n持续更新中，有问题欢迎各位使用右下角小喇叭进行反馈w",
   "projects": [
     {
-      "desc": "为 CTF 选手打造的开箱即用操作系统",
+      "desc": "为 CTF 选手打造的开箱即用操作系统（默认密码 hello-ctf.com）",
       "icon": "i-terminal",
       "title": "CTF-OS",
       "url": "https://github.com/ProbiusOfficial/CTF-OS"

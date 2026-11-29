@@ -52,6 +52,54 @@ def read_archive():
     return _load(ARCHIVE_PATH, "archive")
 
 
+# ---------- 原始文件查看 / 修复（JSON 损坏时的容灾入口） ----------
+
+RAW_FILES = {"cn": CN_PATH, "archive": ARCHIVE_PATH}
+
+
+def _raw_path(which):
+    path = RAW_FILES.get(which)
+    if path is None:
+        raise CtftimeError(f"未知文件：{which}")
+    return path
+
+
+def read_raw(which):
+    """原样读取赛事 JSON 文件内容（即使 JSON 已损坏也能读出）。"""
+    try:
+        with open(_raw_path(which), "r", encoding="utf-8") as f:
+            return f.read()
+    except FileNotFoundError:
+        return ""
+
+
+def save_raw(which, content, proxy=""):
+    """校验 JSON 合法后原样写回，并 commit + push。用于修复损坏的数据文件。"""
+    path = _raw_path(which)
+    try:
+        json.loads(content)
+    except json.JSONDecodeError as e:
+        raise CtftimeError(f"JSON 仍无法解析：{e}")
+    if read_raw(which) == content:
+        return "内容无变化，未提交"
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(content)
+    rel = os.path.relpath(path, REPO_ROOT)
+    message = f"admin: raw edit {os.path.basename(path)}"
+    _git(proxy, "add", rel)
+    _git(proxy, "commit", "-m", message)
+    # 与 write() 一致：先提交再同步，autostash 容忍工作区未提交改动
+    try:
+        _git(proxy, "pull", "--rebase", "--autostash")
+    except CtftimeError as e:
+        raise CtftimeError(
+            f"原始文件已在本地提交（{message}），但同步远程失败：{e}。"
+            "请在服务器上手动 git pull 解决冲突后推送。"
+        )
+    _git(proxy, "push")
+    return f"已校验、提交并推送到本仓库：{message}"
+
+
 def _dump(path, data):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=4)

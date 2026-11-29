@@ -143,6 +143,31 @@ def events_mutate(action):
         return jsonify({"ok": False, "error": str(e)}), 502
 
 
+# ---------- 赛事原始文件（容灾：JSON 损坏时查看 / 修复） ----------
+
+@app.get("/api/events/raw")
+@login_required
+def events_raw_get():
+    try:
+        content = ctftime.read_raw(request.args.get("which", "cn"))
+        return jsonify({"ok": True, "content": content})
+    except ctftime.CtftimeError as e:
+        return jsonify({"ok": False, "error": str(e)}), 400
+
+
+@app.post("/api/events/raw")
+@login_required
+def events_raw_save():
+    body = request.get_json(silent=True) or {}
+    try:
+        result = ctftime.save_raw(body.get("which", "cn"),
+                                  body.get("content", ""),
+                                  proxy=CONFIG["proxy"])
+        return jsonify({"ok": True, "result": result})
+    except ctftime.CtftimeError as e:
+        return jsonify({"ok": False, "error": str(e)}), 400
+
+
 # ---------- 消息盒子（collector 拉取） ----------
 
 def _inbox_request(method, path, **kwargs):

@@ -106,24 +106,19 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 
 ![image.png](https://nssctf.wdf.ink/img/WDTJ/202302072108058.png)
 ![image.png](https://nssctf.wdf.ink/img/WDTJ/202302072108673.png)  
-这是由于Docker官方并没有提供直接支持Kali的源，所以我们使用Debian的源就好：
+这是由于Docker官方并没有提供直接支持Kali的源，所以可以借用 Debian 的源。Kali 是滚动发行版，这里用 Debian 12（bookworm）的源兼容性较好：
 
 ```bash
-printf "%s\n" "deb [arch=amd64] https://download.docker.com/linux/debian buster stable" |\
-sudo tee /etc/apt/sources.list.d/docker-ce.list
-```
-
-并且添加对应的密钥：
-
-```bash
-curl -fsSL https://download.docker.com/linux/debian/gpg | sudo apt-key add -
-```
-
-注意不要忘了给密钥相应权限：
-
-```bash
+sudo mkdir -p /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
 sudo chmod a+r /etc/apt/keyrings/docker.gpg
+
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/debian bookworm stable" |\
+sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 ```
+
+`apt-key` 已经在 Debian 11 / Ubuntu 22.04 之后被移除，不要再使用 `apt-key add`；上面的 `signed-by` 写法是目前的官方方式。
 
 此时再跑一次 `sudo apt-get update`:
 

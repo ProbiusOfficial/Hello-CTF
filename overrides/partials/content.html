@@ -81,8 +81,8 @@ aria-label="{{ lang.t('footer') }}"
 
 <!-- 才懒得给你加空格呢 给你塞个 Pangu.js 哼！ -->
 <head>
-  <script src="https://cdn.jsdelivr.net/npm/pangu.simple@1.0.5/dist/browser/pangu.js"></script>
+  <script src="https://registry.npmmirror.com/pangu/4.0.7/files/dist/browser/pangu.min.js"></script>
   <script>
-    pangu.spacingPage();
+    if (window.pangu) pangu.spacingPage();
   </script>
 </head>
