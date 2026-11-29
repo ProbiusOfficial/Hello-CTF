@@ -25,6 +25,7 @@
 
   {"name":"Python","desc":"MISC方向中用途最广的语言，也是CTF密码学中离不开的语言","url":"https://www.python.org/","tags":["环境基础","密码学"]},
   {"name":"CyberChef","desc":"近乎全能的编码解码工具，在线使用","url":"https://cyberchef.org/","tags":["编码解密"]},
+  {"name":"码小妹 · EBCrypto（原恒烈 CTF 编码工具箱）","desc":"本地优先、零外发的编解码 / 加解密 / 隐写分析工具箱（旧名 EBCTFCodeBox），一千多种注册操作覆盖 23 类能力，支持一把梭智能解码、配方链与图形编码图鉴，核心计算在浏览器本地完成","url":"https://github.com/Henglie/EBCrypto","tags":["编码解密","密码学","隐写工具"]},
   {"name":"Ciphey","desc":"自动化解密工具","url":"https://github.com/Ciphey/Ciphey","tags":["编码解密"]},
   {"name":"CTFCrackTools","desc":"国内首个CTF工具框架，内涵多个主流密码加解密，支持Python插件","url":"https://github.com/0Chencc/CTFCrackTools","tags":["编码解密"]},
 
