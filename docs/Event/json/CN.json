@@ -36,14 +36,6 @@
                 "status": "已经结束"
             },
             {
-                "name": "第二届 OpenHarmony CTF 智能漏洞挖掘赛（决赛提交）",
-                "link": "https://thuctf.tsinghua.edu.cn/harmonyctf/games/2",
-                "comp_time_start": "2026年09月01日 00:00",
-                "comp_time_end": "2026年09月30日 23:59",
-                "detail": "赛制/类型: 线上提交（决赛阶段）\n主办方：清华大学；现场决赛时间地点待定",
-                "status": "已经结束"
-            },
-            {
                 "name": "2026年京津冀大学生信息安全网络攻防大赛（决赛）",
                 "link": "https://www.tjise.edu.cn/info/1008/5580.htm",
                 "comp_time_start": "2026年10月11日 00:00",
@@ -76,7 +68,7 @@
                 "status": "已经结束"
             }
         ],
-        "total": 9,
+        "total": 8,
         "page": 1,
         "size": 20
     },

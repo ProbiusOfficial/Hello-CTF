@@ -261,7 +261,7 @@
         "比赛权重": "0",
         "赛事主办": "CTF7 (https://ctftime.org/team/445464)",
         "比赛ID": "1713",
-        "比赛状态": "nowrunning"
+        "比赛状态": "past"
     },
     {
         "比赛名称": "CyberNSK2027-Qualifier",
@@ -378,7 +378,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "https://wolvctf.io/",
         "比赛标志": "https://ctftime.org/media/events/wolverine-logo-square1_1.jpg",
-        "比赛权重": "0",
+        "比赛权重": "64.65",
         "赛事主办": "wolvsec (https://ctftime.org/team/83621)",
         "比赛ID": "766",
         "比赛状态": "past"
@@ -402,7 +402,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "https://eyesopensecurity.com/ctf-briefing.html",
         "比赛标志": "https://ctftime.org/media/events/Template_Speaker_-_2026_4.png",
-        "比赛权重": "0",
+        "比赛权重": "25.00",
         "赛事主办": "EyesOpen_Security (https://ctftime.org/team/200580)",
         "比赛ID": "847",
         "比赛状态": "past"
@@ -1449,18 +1449,6 @@
         "比赛权重": "25.00",
         "赛事主办": "z0d1ak (https://ctftime.org/team/373452)",
         "比赛ID": "1648",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "BrunnerCTF 2026",
-        "比赛时间": "2026-08-21 20:00:00 - 2026-08-23 20:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3065.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.brunnerne.dk/",
-        "比赛标志": "https://ctftime.org/media/events/Logo_-_2-7.png",
-        "比赛权重": "24.66",
-        "赛事主办": "Brunnerne (https://ctftime.org/team/155032)",
-        "比赛ID": "1341",
         "比赛状态": "past"
     }
 ]
