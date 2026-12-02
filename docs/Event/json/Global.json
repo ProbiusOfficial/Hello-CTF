@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "BlackHat MEA CTF Final 2026",
-        "比赛时间": "2026-12-01 23:14:59 - 2026-12-03 23:14:59 UTC+8",
-        "添加日历": "https://ctftime.org/event/3386.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://blackhatmea.com/capture-the-flag",
-        "比赛标志": "https://ctftime.org/media/events/9f419586e0dedbff0130e6f487ddc54c_1.png",
-        "比赛权重": "0.00",
-        "赛事主办": "SAFCSP (https://ctftime.org/team/54707)",
-        "比赛ID": "826",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
         "比赛时间": "2026-12-03 12:00:00 - 2026-12-06 12:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3509.ics",
@@ -60,6 +48,18 @@
         "比赛状态": "oncoming"
     },
     {
+        "比赛名称": "Human vs Machine 01",
+        "比赛时间": "2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3519.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://ctf.openpandora.tech/",
+        "比赛标志": "",
+        "比赛权重": "0.00",
+        "赛事主办": "Little Hot Peppers (https://ctftime.org/team/454278)",
+        "比赛ID": "1773",
+        "比赛状态": "oncoming"
+    },
+    {
         "比赛名称": "niteCTF 2026",
         "比赛时间": "2026-12-11 20:00:00 - 2026-12-13 20:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3367.ics",
@@ -105,6 +105,18 @@
         "比赛权重": "22.90",
         "赛事主办": "sarrus (https://ctftime.org/team/393723)",
         "比赛ID": "527",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "Securinets CTF Finals 2026",
+        "比赛时间": "2026-12-19 16:00:00 - 2026-12-21 03:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3520.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://ctf.securinets.tn/",
+        "比赛标志": "https://ctftime.org/media/events/logo_141.png",
+        "比赛权重": "0.00",
+        "赛事主办": "Securinets (https://ctftime.org/team/5084)",
+        "比赛ID": "105",
         "比赛状态": "oncoming"
     },
     {
@@ -173,7 +185,7 @@
         "添加日历": "https://ctftime.org/event/3511.ics",
         "比赛形式": "Jeopardy",
         "比赛链接": "https://voidteamjo.com/",
-        "比赛标志": "https://ctftime.org/media/events/Neon_CTF_Qualifiers__The_Final_Exploit.png",
+        "比赛标志": "https://ctftime.org/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png",
         "比赛权重": "0.00",
         "赛事主办": "OxV01D (https://ctftime.org/team/427687)",
         "比赛ID": "1766",
@@ -252,6 +264,18 @@
         "比赛状态": "nowrunning"
     },
     {
+        "比赛名称": "BlackHat MEA CTF Final 2026",
+        "比赛时间": "2026-12-01 23:14:59 - 2026-12-03 23:14:59 UTC+8",
+        "添加日历": "https://ctftime.org/event/3386.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://blackhatmea.com/capture-the-flag",
+        "比赛标志": "https://ctftime.org/media/events/9f419586e0dedbff0130e6f487ddc54c_1.png",
+        "比赛权重": "0",
+        "赛事主办": "SAFCSP (https://ctftime.org/team/54707)",
+        "比赛ID": "826",
+        "比赛状态": "nowrunning"
+    },
+    {
         "比赛名称": "Black Hat India 2026 Official CTF",
         "比赛时间": "2026-11-28 22:00:00 - 2026-11-29 22:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3510.ics",
@@ -261,6 +285,18 @@
         "比赛权重": "0",
         "赛事主办": "CTF7 (https://ctftime.org/team/445464)",
         "比赛ID": "1713",
+        "比赛状态": "past"
+    },
+    {
+        "比赛名称": "m0leCon 2027 Beginner CTF",
+        "比赛时间": "2026-11-28 21:00:00 - 2026-11-29 02:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3521.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://2027.beginner.m0lecon.it/",
+        "比赛标志": "",
+        "比赛权重": "0",
+        "赛事主办": "pwnthem0le (https://ctftime.org/team/60467)",
+        "比赛ID": "372",
         "比赛状态": "past"
     },
     {
@@ -1437,18 +1473,6 @@
         "比赛权重": "0.00",
         "赛事主办": "haruulzangi-organizers (https://ctftime.org/team/266812)",
         "比赛ID": "985",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "z0d1ak CTF Qualifiers",
-        "比赛时间": "2026-08-22 00:00:00 - 2026-08-23 12:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3370.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.z0d1ak.org/",
-        "比赛标志": "https://ctftime.org/media/events/Zodiak_CTF_Logo.png",
-        "比赛权重": "25.00",
-        "赛事主办": "z0d1ak (https://ctftime.org/team/373452)",
-        "比赛ID": "1648",
         "比赛状态": "past"
     }
 ]
