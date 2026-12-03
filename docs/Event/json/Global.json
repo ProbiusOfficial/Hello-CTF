@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
-        "比赛时间": "2026-12-03 12:00:00 - 2026-12-06 12:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3509.ics",
-        "比赛形式": "Hack quest",
-        "比赛链接": "https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration",
-        "比赛标志": "",
-        "比赛权重": "0.00",
-        "赛事主办": "LoveFromMimic (https://ctftime.org/team/364644)",
-        "比赛ID": "1212",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "TUCTF 2026",
         "比赛时间": "2026-12-04 18:00:00 - 2026-12-07 02:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3518.ics",
@@ -108,6 +96,18 @@
         "比赛状态": "oncoming"
     },
     {
+        "比赛名称": "Root the Night: OffSec Dubai Chapter CTF 2026",
+        "比赛时间": "2026-12-18 22:00:00 - 2026-12-19 00:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3523.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105",
+        "比赛标志": "https://ctftime.org/media/events/2352090.png",
+        "比赛权重": "0.00",
+        "赛事主办": "OffSec UAE Chapter (https://ctftime.org/team/457856)",
+        "比赛ID": "1784",
+        "比赛状态": "oncoming"
+    },
+    {
         "比赛名称": "Securinets CTF Finals 2026",
         "比赛时间": "2026-12-19 16:00:00 - 2026-12-21 03:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3520.ics",
@@ -180,7 +180,7 @@
         "比赛状态": "oncoming"
     },
     {
-        "比赛名称": "THE FINAL EXPLOIT CTF 2026—QUALIFIERS",
+        "比赛名称": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
         "比赛时间": "2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3511.ics",
         "比赛形式": "Jeopardy",
@@ -213,6 +213,18 @@
         "比赛权重": "50.00",
         "赛事主办": "UofTCTF (https://ctftime.org/team/139261)",
         "比赛ID": "1052",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "2027 Embedded Capture the Flag",
+        "比赛时间": "2027-01-21 01:00:00 - 2027-04-15 00:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3527.ics",
+        "比赛形式": "Attack-Defense",
+        "比赛链接": "https://ectf.mitre.org/",
+        "比赛标志": "",
+        "比赛权重": "0",
+        "赛事主办": "ectfmitre (https://ctftime.org/team/87292)",
+        "比赛ID": "364",
         "比赛状态": "oncoming"
     },
     {
@@ -264,6 +276,18 @@
         "比赛状态": "nowrunning"
     },
     {
+        "比赛名称": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
+        "比赛时间": "2026-12-03 12:00:00 - 2026-12-06 12:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3509.ics",
+        "比赛形式": "Hack quest",
+        "比赛链接": "https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration",
+        "比赛标志": "",
+        "比赛权重": "0.00",
+        "赛事主办": "LoveFromMimic (https://ctftime.org/team/364644)",
+        "比赛ID": "1212",
+        "比赛状态": "nowrunning"
+    },
+    {
         "比赛名称": "BlackHat MEA CTF Final 2026",
         "比赛时间": "2026-12-01 23:14:59 - 2026-12-03 23:14:59 UTC+8",
         "添加日历": "https://ctftime.org/event/3386.ics",
@@ -273,7 +297,7 @@
         "比赛权重": "0",
         "赛事主办": "SAFCSP (https://ctftime.org/team/54707)",
         "比赛ID": "826",
-        "比赛状态": "nowrunning"
+        "比赛状态": "past"
     },
     {
         "比赛名称": "Black Hat India 2026 Official CTF",
@@ -1461,18 +1485,6 @@
         "比赛权重": "25.00",
         "赛事主办": "Ex0rcists (https://ctftime.org/team/311156)",
         "比赛ID": "1668",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "Haruulzangi CTF 2026 Qualifier",
-        "比赛时间": "2026-08-22 09:00:00 - 2026-08-23 09:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3379.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://2026.haruulzangi.mn/",
-        "比赛标志": "https://ctftime.org/media/events/haruul_zangi_logo_updated_2.png",
-        "比赛权重": "0.00",
-        "赛事主办": "haruulzangi-organizers (https://ctftime.org/team/266812)",
-        "比赛ID": "985",
         "比赛状态": "past"
     }
 ]
