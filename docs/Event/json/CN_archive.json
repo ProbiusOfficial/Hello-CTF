@@ -82,11 +82,17 @@
                 "status": "已经结束"
             },
             {
-                "name": "第二届 OpenHarmony CTF 智能漏洞挖掘赛（决赛提交）",
-                "link": "https://thuctf.tsinghua.edu.cn/harmonyctf/games/2",
-                "comp_time_start": "2026年09月01日 00:00",
-                "comp_time_end": "2026年09月30日 23:59",
-                "detail": "赛制/类型: 线上提交（决赛阶段）\n主办方：清华大学；现场决赛时间地点待定",
+                "name": "“铸网-2026”山东省工业互联网网络安全职业技能竞赛暨攻防演练（鲁智杯）",
+                "link": "https://mp.weixin.qq.com/s/K1xD5t-7sExZWwD1FtMrXA",
+                "detail": "仅确认现场决赛日期为 2026-09-10（济南）；线上初赛在 2026 年 9 月上旬举行，官方通知未公布具体日期（时间字段仅为日期占位，非实际开赛时间）。\n主办：山东省通信管理局等；报名已于 08-05 截止",
+                "status": "已经结束",
+                "comp_time_start": "2026年09月10日 00:00",
+                "comp_time_end": "2026年09月10日 23:59"
+            },
+            {
+                "name": "2026年电信和互联网行业网络安全管理员职业技能竞赛",
+                "link": "https://mp.weixin.qq.com/s/DFokodTJ4nm30TQ7ffzWug",
+                "detail": "竞赛分选拔赛与全国总决赛两个阶段：选拔赛计划于 2026-10-30 前完成；全国总决赛计划于 2026-11-30 前完成。未检索到实际举办日期及获奖结果公告，故不标注具体比赛时间。\n详见 https://mp.weixin.qq.com/s/DFokodTJ4nm30TQ7ffzWug",
                 "status": "已经结束"
             }
         ]
