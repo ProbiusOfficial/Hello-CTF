@@ -1,0 +1,106 @@
+{
+    "success": true,
+    "data": {
+        "result": [
+            {
+                "name": "第二届 OpenHarmony CTF 智能漏洞挖掘赛（现场决赛）",
+                "link": "https://thuctf.tsinghua.edu.cn/harmonyctf/",
+                "detail": "赛制/类型: 线下决赛（Agentic 方案路演答辩 + 现场测评）\n线上提交 10-15 09:00 至 10-20 09:00 已结束；现场决赛 2026 年 12 月举办，具体时间地点待通知",
+                "status": "时间待定",
+                "pending": true
+            },
+            {
+                "name": "第五届中国研究生网络安全创新大赛（决赛）",
+                "link": "https://cpipc.acge.org.cn/cw/contestNews/detail/2c90800c8093eef401809d33b36f0652/2c9080199ed8b78d019ed96ceea21560",
+                "detail": "赛制/类型: AWD Plus + 靶场渗透（决赛）\n决赛入围名单于 11-30 公布；官网称决赛拟于 2026 年 12 月底在哈尔滨市南岗区举行，具体日期以大赛官网通知为准",
+                "status": "时间待定",
+                "pending": true
+            },
+            {
+                "name": "河南省第八届“金盾信安杯”网络与数据安全大赛",
+                "link": "https://www.zzsvtc.edu.cn/info/1211/12493.htm",
+                "comp_time_start": "2026年12月12日 09:00",
+                "comp_time_end": "2026年12月12日 17:00",
+                "detail": "赛制/类型: 线上挑战赛（理论 + CTF）\n主办：河南省计算机学会、河南省网络空间安全协会；报名截止 12-10 18:00；仅限河南省内高校，3 人一队、不可跨校组队；12-12 19:00 前提交 WP",
+                "status": "即将开始"
+            },
+            {
+                "name": "Real World CTF 智能体挑战赛（第一届）",
+                "link": "https://realworldctf.cn/",
+                "comp_time_start": "2026年12月19日 10:00",
+                "comp_time_end": "2026年12月20日 22:00",
+                "detail": "赛制/类型: AI Agent 自主解题（线上，36 小时比赛窗口，每队最长 5 小时）\n第七届 Real World CTF 首次推出 Agent Challenge；报名截止 12-18 18:00；最晚 12-20 17:00 开始答题",
+                "status": "即将开始"
+            },
+            {
+                "name": "第二十届全国大学生信息安全竞赛（创新实践能力赛）暨第四届“长城杯”网数智安全大赛（防护赛）",
+                "link": "https://www.itsec.gov.cn/zxxw/202611/t20261112_282181.html",
+                "comp_time_start": "2026年12月27日 00:00",
+                "comp_time_end": "2026年12月27日 23:59",
+                "detail": "赛制/类型: 线上初赛（创新实践能力赛，CTF 夺旗）\n主办：中国信息安全测评中心、教育部高等学校网络空间安全专业教学指导委员会；报名截止 12-13 24:00；初赛拟于 12-27 举办，具体时间以官网（ccb.itsec.gov.cn、ciscn.cn）为准；半决赛、总决赛为线下赛，时间地点另行通知",
+                "status": "即将开始"
+            },
+            {
+                "name": "HKCERT CTF 2026（决赛）",
+                "link": "https://ctf.hkcert.org/zh",
+                "comp_time_start": "2027年01月07日 00:00",
+                "comp_time_end": "2027年01月07日 23:59",
+                "detail": "赛制/类型: 线下决赛（香港）\n线上初赛 11-06 至 11-07 已结束；决赛 2027-01-07 举行，具体安排以官网为准",
+                "status": "即将开始"
+            },
+            {
+                "name": "MoeCTF 2026",
+                "link": "https://ctf.xidian.edu.cn/games/37/",
+                "comp_time_start": "2026年08月09日 09:00",
+                "comp_time_end": "2026年10月09日 17:00",
+                "detail": "面向 26 级新生\n比赛赛制：单人线上解题模式。\n比赛内容：涵盖 Web 安全与渗透测试、软件逆向工程、二进制漏洞利用、现代密码学、取证与安全杂项、Python 沙箱逃逸、开发与运维基础、美工设计等。\n赛事官方 QQ 群 1033688742",
+                "freshman": true,
+                "status": "已经结束"
+            },
+            {
+                "name": "2026年京津冀大学生信息安全网络攻防大赛（决赛）",
+                "link": "https://www.tjise.edu.cn/info/1008/5580.htm",
+                "comp_time_start": "2026年10月11日 00:00",
+                "comp_time_end": "2026年10月11日 23:59",
+                "detail": "赛制/类型: 线下决赛（渗透测试+应急响应）\n地点：天津市大学软件学院（天津）",
+                "status": "已经结束"
+            },
+            {
+                "name": "第二届 OpenHarmony CTF 智能漏洞挖掘赛（决赛提交）",
+                "link": "https://thuctf.tsinghua.edu.cn/harmonyctf/games/2",
+                "comp_time_start": "2026年10月15日 09:00",
+                "comp_time_end": "2026年10月20日 09:00",
+                "detail": "赛制/类型: 线上提交（决赛阶段，120 小时）\n主办：OpenHarmony 项目群工作委员会、OpenHarmony 安全委员会；线上提交 10-15 09:00 至 10-20 09:00",
+                "status": "已经结束"
+            },
+            {
+                "name": "BITs2CTF 2026（初赛）",
+                "link": "https://zone.ci/secarticles/wx/553536.html",
+                "comp_time_start": "2026年10月24日 10:00",
+                "comp_time_end": "2026年10月25日 10:00",
+                "detail": "赛制/类型: 线上Jeopardy解题赛（初赛，24h）\n主办：北京理工大学 BITs2Sys 战队；校级学科竞赛",
+                "status": "已经结束"
+            },
+            {
+                "name": "BITs2CTF 2026（决赛）",
+                "link": "https://zone.ci/secarticles/wx/553536.html",
+                "comp_time_start": "2026年11月01日 09:00",
+                "comp_time_end": "2026年11月01日 17:00",
+                "detail": "赛制/类型: 线下决赛\n地点：北京理工大学良乡校区（北京）",
+                "status": "已经结束"
+            },
+            {
+                "name": "第五届中国研究生网络安全创新大赛（实网对抗初赛）",
+                "link": "https://cpipc.acge.org.cn/cw/contestNews/detail/2c90800c8093eef401809d33b36f0652/2c9080199ed8b78d019ed96ceea21560",
+                "comp_time_start": "2026年11月14日 09:00",
+                "comp_time_end": "2026年11月14日 17:00",
+                "detail": "赛制/类型: CTF 夺旗（实网对抗赛初赛，原定 10-24，调整至 11-14 09:00-17:00）\n主办：教育部学位中心等；报名截止 10-18",
+                "status": "已经结束"
+            }
+        ],
+        "total": 12,
+        "page": 1,
+        "size": 20
+    },
+    "msg": ""
+}
