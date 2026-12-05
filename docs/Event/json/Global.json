@@ -1,29 +1,5 @@
 [
     {
-        "比赛名称": "x3CTF 2026",
-        "比赛时间": "2026-12-05 02:00:00 - 2026-12-07 02:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3450.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://x3c.tf/",
-        "比赛标志": "https://ctftime.org/media/events/x3_26_logo_square_v2.png",
-        "比赛权重": "0.00",
-        "赛事主办": "x3CTF (https://ctftime.org/team/309820)",
-        "比赛ID": "1153",
-        "比赛状态": "oncoming"
-    },
-    {
-        "比赛名称": "bi0sCTF 2026",
-        "比赛时间": "2026-12-05 13:00:00 - 2026-12-07 01:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3480.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.bi0s.in/",
-        "比赛标志": "https://ctftime.org/media/events/dark-logo_1.png",
-        "比赛权重": "79.51",
-        "赛事主办": "bi0s (https://ctftime.org/team/662)",
-        "比赛ID": "31",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "Human vs Machine 01",
         "比赛时间": "2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3519.ics",
@@ -221,7 +197,7 @@
         "添加日历": "https://ctftime.org/event/3530.ics",
         "比赛形式": "Jeopardy",
         "比赛链接": "https://rawstrix.com/ctf/",
-        "比赛标志": "https://ctftime.org/media/events/rawstrix-app-icon-dark-square-1024_2.png",
+        "比赛标志": "https://ctftime.org/media/events/rawstrix-app-icon-dark-square-1024_3.png",
         "比赛权重": "0.00",
         "赛事主办": "Rawstrix (https://ctftime.org/team/457896)",
         "比赛ID": "1786",
@@ -297,6 +273,30 @@
         "比赛权重": "0",
         "赛事主办": "ascii overflow (https://ctftime.org/team/15360)",
         "比赛ID": "147",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "x3CTF 2026",
+        "比赛时间": "2026-12-05 02:00:00 - 2026-12-07 02:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3450.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://x3c.tf/",
+        "比赛标志": "https://ctftime.org/media/events/x3_26_logo_square_v2.png",
+        "比赛权重": "0",
+        "赛事主办": "x3CTF (https://ctftime.org/team/309820)",
+        "比赛ID": "1153",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "bi0sCTF 2026",
+        "比赛时间": "2026-12-05 13:00:00 - 2026-12-07 01:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3480.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://ctf.bi0s.in/",
+        "比赛标志": "https://ctftime.org/media/events/dark-logo_1.png",
+        "比赛权重": "79.51",
+        "赛事主办": "bi0s (https://ctftime.org/team/662)",
+        "比赛ID": "31",
         "比赛状态": "nowrunning"
     },
     {
@@ -390,7 +390,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "https://qualification.redx.site/",
         "比赛标志": "https://ctftime.org/media/events/Gemini_Generated_Image_ayukqbayukqbayuk.jpg",
-        "比赛权重": "0",
+        "比赛权重": "23.97",
         "赛事主办": "RedReaper (https://ctftime.org/team/453520)",
         "比赛ID": "1753",
         "比赛状态": "past"
