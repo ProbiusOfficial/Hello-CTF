@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "Human vs Machine 01",
-        "比赛时间": "2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3519.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.openpandora.tech/",
-        "比赛标志": "",
-        "比赛权重": "0.00",
-        "赛事主办": "Little Hot Peppers (https://ctftime.org/team/454278)",
-        "比赛ID": "1773",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "niteCTF 2026",
         "比赛时间": "2026-12-11 20:00:00 - 2026-12-13 20:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3367.ics",
@@ -252,18 +240,6 @@
         "比赛状态": "nowrunning"
     },
     {
-        "比赛名称": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
-        "比赛时间": "2026-12-03 12:00:00 - 2026-12-06 12:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3509.ics",
-        "比赛形式": "Hack quest",
-        "比赛链接": "https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration",
-        "比赛标志": "",
-        "比赛权重": "0.00",
-        "赛事主办": "LoveFromMimic (https://ctftime.org/team/364644)",
-        "比赛ID": "1212",
-        "比赛状态": "nowrunning"
-    },
-    {
         "比赛名称": "TUCTF 2026",
         "比赛时间": "2026-12-04 18:00:00 - 2026-12-07 02:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3518.ics",
@@ -298,6 +274,30 @@
         "赛事主办": "bi0s (https://ctftime.org/team/662)",
         "比赛ID": "31",
         "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "Human vs Machine 01",
+        "比赛时间": "2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3519.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://ctf.openpandora.tech/",
+        "比赛标志": "",
+        "比赛权重": "0",
+        "赛事主办": "Little Hot Peppers (https://ctftime.org/team/454278)",
+        "比赛ID": "1773",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
+        "比赛时间": "2026-12-03 12:00:00 - 2026-12-06 12:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3509.ics",
+        "比赛形式": "Hack quest",
+        "比赛链接": "https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration",
+        "比赛标志": "",
+        "比赛权重": "0.00",
+        "赛事主办": "LoveFromMimic (https://ctftime.org/team/364644)",
+        "比赛ID": "1212",
+        "比赛状态": "past"
     },
     {
         "比赛名称": "BlackHat MEA CTF Final 2026",
@@ -354,7 +354,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "https://l3m0nctf.xyz/",
         "比赛标志": "https://ctftime.org/media/events/logo_4.jpeg",
-        "比赛权重": "0",
+        "比赛权重": "24.92",
         "赛事主办": "L3m0n CTF (https://ctftime.org/team/417627)",
         "比赛ID": "1468",
         "比赛状态": "past"
@@ -378,7 +378,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "https://n0v4ctf.devs.surf/",
         "比赛标志": "https://ctftime.org/media/events/7b7122f8-2612-4678-b769-2d5ef3630813.png",
-        "比赛权重": "0",
+        "比赛权重": "22.69",
         "赛事主办": "NovaRun (https://ctftime.org/team/435904)",
         "比赛ID": "1771",
         "比赛状态": "past"
@@ -1485,18 +1485,6 @@
         "比赛权重": "25.00",
         "赛事主办": "Group 0x1A (https://ctftime.org/team/418959)",
         "比赛ID": "1478",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "$N1PH€RS 3.0 CTF",
-        "比赛时间": "2026-08-22 11:15:00 - 2026-08-22 19:15:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3397.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://stjctf2026.tamilctf.com/",
-        "比赛标志": "https://ctftime.org/media/events/Ex0rcists_logo.jpg",
-        "比赛权重": "25.00",
-        "赛事主办": "Ex0rcists (https://ctftime.org/team/311156)",
-        "比赛ID": "1668",
         "比赛状态": "past"
     }
 ]
