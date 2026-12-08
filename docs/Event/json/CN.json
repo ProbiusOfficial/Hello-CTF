@@ -49,15 +49,6 @@
                 "status": "即将开始"
             },
             {
-                "name": "MoeCTF 2026",
-                "link": "https://ctf.xidian.edu.cn/games/37/",
-                "comp_time_start": "2026年08月09日 09:00",
-                "comp_time_end": "2026年10月09日 17:00",
-                "detail": "面向 26 级新生\n比赛赛制：单人线上解题模式。\n比赛内容：涵盖 Web 安全与渗透测试、软件逆向工程、二进制漏洞利用、现代密码学、取证与安全杂项、Python 沙箱逃逸、开发与运维基础、美工设计等。\n赛事官方 QQ 群 1033688742",
-                "freshman": true,
-                "status": "已经结束"
-            },
-            {
                 "name": "2026年京津冀大学生信息安全网络攻防大赛（决赛）",
                 "link": "https://www.tjise.edu.cn/info/1008/5580.htm",
                 "comp_time_start": "2026年10月11日 00:00",
@@ -98,7 +89,7 @@
                 "status": "已经结束"
             }
         ],
-        "total": 12,
+        "total": 11,
         "page": 1,
         "size": 20
     },
