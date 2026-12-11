@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "niteCTF 2026",
-        "比赛时间": "2026-12-11 20:00:00 - 2026-12-13 20:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3367.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://nitectf.cryptonitemit.in/",
-        "比赛标志": "https://ctftime.org/media/events/nitectf_logo.png",
-        "比赛权重": "59.00",
-        "赛事主办": "Cryptonite (https://ctftime.org/team/62713)",
-        "比赛ID": "663",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "Leo's 20th Birthday Bash",
         "比赛时间": "2026-12-12 09:00:00 - 2026-12-13 09:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3498.ics",
@@ -300,6 +288,18 @@
         "比赛状态": "oncoming"
     },
     {
+        "比赛名称": "niteCTF 2026",
+        "比赛时间": "2026-12-11 20:00:00 - 2026-12-13 20:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3367.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://nitectf.cryptonitemit.in/",
+        "比赛标志": "https://ctftime.org/media/events/nitectf_logo.png",
+        "比赛权重": "59.00",
+        "赛事主办": "Cryptonite (https://ctftime.org/team/62713)",
+        "比赛ID": "663",
+        "比赛状态": "nowrunning"
+    },
+    {
         "比赛名称": "Human vs Machine 01",
         "比赛时间": "2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3519.ics",
@@ -366,7 +366,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "https://blackhatmea.com/capture-the-flag",
         "比赛标志": "https://ctftime.org/media/events/9f419586e0dedbff0130e6f487ddc54c_1.png",
-        "比赛权重": "0",
+        "比赛权重": "0.00",
         "赛事主办": "SAFCSP (https://ctftime.org/team/54707)",
         "比赛ID": "826",
         "比赛状态": "past"
