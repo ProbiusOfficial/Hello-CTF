@@ -4,20 +4,11 @@ PRODID:-//Hello-CTF//CN//
 CALSCALE:GREGORIAN
 X-WR-CALNAME:CN
 BEGIN:VEVENT
-SUMMARY:河南省第八届“金盾信安杯”网络与数据安全大赛
-DTSTART:20261212T010000Z
-DTEND:20261212T090000Z
-UID:2f4b9a4642ad8de3f5568271459a2b16
-DTSTAMP:20261211T132519Z
-URL:https://www.zzsvtc.edu.cn/info/1211/12493.htm
-DESCRIPTION:https://www.zzsvtc.edu.cn/info/1211/12493.htm | 赛制/类型:线上挑战赛（理论+CTF）主办：河南省计算机学会、河南省网络空间安全协会；报名截止12-1018:00；仅限河南省内高校，3人一队、不可跨校组队；12-1219:00前提交WP
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Real World CTF 智能体挑战赛（第一届）
 DTSTART:20261219T020000Z
 DTEND:20261220T140000Z
 UID:80b813736de04f5c6d06d3e6973eae0b
-DTSTAMP:20261211T132519Z
+DTSTAMP:20261212T132935Z
 URL:https://realworldctf.cn/
 DESCRIPTION:https://realworldctf.cn/ | 赛制/类型:AIAgent自主解题（线上，36小时比赛窗口，每队最长5小时）第七届RealWorldCTF首次推出AgentChallenge；报名截止12-1818:00；最晚12-2017:00开始答题
 END:VEVENT
@@ -26,7 +17,7 @@ SUMMARY:第二十届全国大学生信息安全竞赛（创新实践能力赛）
 DTSTART:20261226T160000Z
 DTEND:20261227T155900Z
 UID:a2772c12186091dbb141e8e92f793348
-DTSTAMP:20261211T132519Z
+DTSTAMP:20261212T132935Z
 URL:https://www.itsec.gov.cn/zxxw/202611/t20261112_282181.html
 DESCRIPTION:https://www.itsec.gov.cn/zxxw/202611/t20261112_282181.html | 赛制/类型:线上初赛（创新实践能力赛，CTF夺旗）主办：中国信息安全测评中心、教育部高等学校网络空间安全专业教学指导委员会；报名截止12-1324:00；初赛拟于12-27举办，具体时间以官网（ccb.itsec.gov.cn、ciscn.cn）为准；半决赛、总决赛为线下赛，时间地点另行通知
 END:VEVENT
@@ -35,7 +26,7 @@ SUMMARY:HKCERT CTF 2026（决赛）
 DTSTART:20270106T160000Z
 DTEND:20270107T155900Z
 UID:dbcd32122f08710336c278316663cebd
-DTSTAMP:20261211T132519Z
+DTSTAMP:20261212T132935Z
 URL:https://ctf.hkcert.org/zh
 DESCRIPTION:https://ctf.hkcert.org/zh | 赛制/类型:线下决赛（香港）线上初赛11-06至11-07已结束；决赛2027-01-07举行，具体安排以官网为准
 END:VEVENT
@@ -44,7 +35,7 @@ SUMMARY:第二届 OpenHarmony CTF 智能漏洞挖掘赛（决赛提交）
 DTSTART:20261015T010000Z
 DTEND:20261020T010000Z
 UID:b138e76457318e58ce51e62757371816
-DTSTAMP:20261211T132519Z
+DTSTAMP:20261212T132935Z
 URL:https://thuctf.tsinghua.edu.cn/harmonyctf/games/2
 DESCRIPTION:https://thuctf.tsinghua.edu.cn/harmonyctf/games/2 | 赛制/类型:线上提交（决赛阶段，120小时）主办：OpenHarmony项目群工作委员会、OpenHarmony安全委员会；线上提交10-1509:00至10-2009:00
 END:VEVENT
@@ -53,7 +44,7 @@ SUMMARY:BITs2CTF 2026（初赛）
 DTSTART:20261024T020000Z
 DTEND:20261025T020000Z
 UID:82195a44ff47202e48014662bc7fb9b6
-DTSTAMP:20261211T132519Z
+DTSTAMP:20261212T132935Z
 URL:https://zone.ci/secarticles/wx/553536.html
 DESCRIPTION:https://zone.ci/secarticles/wx/553536.html | 赛制/类型:线上Jeopardy解题赛（初赛，24h）主办：北京理工大学BITs2Sys战队；校级学科竞赛
 END:VEVENT
@@ -62,7 +53,7 @@ SUMMARY:BITs2CTF 2026（决赛）
 DTSTART:20261101T010000Z
 DTEND:20261101T090000Z
 UID:7af0323cedad1857a04f24b226742942
-DTSTAMP:20261211T132519Z
+DTSTAMP:20261212T132935Z
 URL:https://zone.ci/secarticles/wx/553536.html
 DESCRIPTION:https://zone.ci/secarticles/wx/553536.html | 赛制/类型:线下决赛地点：北京理工大学良乡校区（北京）
 END:VEVENT
@@ -71,8 +62,17 @@ SUMMARY:第五届中国研究生网络安全创新大赛（实网对抗初赛）
 DTSTART:20261114T010000Z
 DTEND:20261114T090000Z
 UID:bbda4cac0f016734a19d119b98faebeb
-DTSTAMP:20261211T132519Z
+DTSTAMP:20261212T132935Z
 URL:https://cpipc.acge.org.cn/cw/contestNews/detail/2c90800c8093eef401809d33b36f0652/2c9080199ed8b78d019ed96ceea21560
 DESCRIPTION:https://cpipc.acge.org.cn/cw/contestNews/detail/2c90800c8093eef401809d33b36f0652/2c9080199ed8b78d019ed96ceea21560 | 赛制/类型:CTF夺旗（实网对抗赛初赛，原定10-24，调整至11-1409:00-17:00）主办：教育部学位中心等；报名截止10-18
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:河南省第八届“金盾信安杯”网络与数据安全大赛
+DTSTART:20261212T010000Z
+DTEND:20261212T090000Z
+UID:2f4b9a4642ad8de3f5568271459a2b16
+DTSTAMP:20261212T132935Z
+URL:https://www.zzsvtc.edu.cn/info/1211/12493.htm
+DESCRIPTION:https://www.zzsvtc.edu.cn/info/1211/12493.htm | 赛制/类型:线上挑战赛（理论+CTF）主办：河南省计算机学会、河南省网络空间安全协会；报名截止12-1018:00；仅限河南省内高校，3人一队、不可跨校组队；12-1219:00前提交WP
 END:VEVENT
 END:VCALENDAR

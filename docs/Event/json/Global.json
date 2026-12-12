@@ -1,53 +1,5 @@
 [
     {
-        "比赛名称": "Leo's 20th Birthday Bash",
-        "比赛时间": "2026-12-12 09:00:00 - 2026-12-13 09:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3498.ics",
-        "比赛形式": "Hack quest",
-        "比赛链接": "https://dmoj.ca/contest/leo20",
-        "比赛标志": "https://ctftime.org/media/events/this-is-not-a-clue.png",
-        "比赛权重": "0",
-        "赛事主办": "SanguineChameleon (https://ctftime.org/team/453781)",
-        "比赛ID": "1757",
-        "比赛状态": "oncoming"
-    },
-    {
-        "比赛名称": "L3m0n CTF 2026 (Finals)",
-        "比赛时间": "2026-12-12 12:30:00 - 2026-12-13 12:30:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3532.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://l3m0nctf.xyz/",
-        "比赛标志": "https://ctftime.org/media/events/logo_5.jpeg",
-        "比赛权重": "0.00",
-        "赛事主办": "L3m0n CTF (https://ctftime.org/team/417627)",
-        "比赛ID": "1468",
-        "比赛状态": "oncoming"
-    },
-    {
-        "比赛名称": "OTERIA Cyber Cup #4",
-        "比赛时间": "2026-12-12 17:00:00 - 2026-12-13 01:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3505.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://www.oteria-cyber-cup.fr/",
-        "比赛标志": "",
-        "比赛权重": "0",
-        "赛事主办": "OteriHack (https://ctftime.org/team/190074)",
-        "比赛ID": "1740",
-        "比赛状态": "oncoming"
-    },
-    {
-        "比赛名称": "SecurITy Challenge - VianuCTF 2026 Qualifiers",
-        "比赛时间": "2026-12-12 18:00:00 - 2026-12-13 18:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3524.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://vianuhack.club/",
-        "比赛标志": "https://ctftime.org/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2.png",
-        "比赛权重": "0",
-        "赛事主办": "vianu_hack (https://ctftime.org/team/379530)",
-        "比赛ID": "1458",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "BSides Algiers 2026",
         "比赛时间": "2026-12-18 03:00:00 - 2026-12-19 15:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3475.ics",
@@ -297,6 +249,54 @@
         "比赛权重": "59.00",
         "赛事主办": "Cryptonite (https://ctftime.org/team/62713)",
         "比赛ID": "663",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "Leo's 20th Birthday Bash",
+        "比赛时间": "2026-12-12 09:00:00 - 2026-12-13 09:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3498.ics",
+        "比赛形式": "Hack quest",
+        "比赛链接": "https://dmoj.ca/contest/leo20",
+        "比赛标志": "https://ctftime.org/media/events/this-is-not-a-clue.png",
+        "比赛权重": "0",
+        "赛事主办": "SanguineChameleon (https://ctftime.org/team/453781)",
+        "比赛ID": "1757",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "L3m0n CTF 2026 (Finals)",
+        "比赛时间": "2026-12-12 12:30:00 - 2026-12-13 12:30:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3532.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://l3m0nctf.xyz/",
+        "比赛标志": "https://ctftime.org/media/events/logo_5.jpeg",
+        "比赛权重": "0.00",
+        "赛事主办": "L3m0n CTF (https://ctftime.org/team/417627)",
+        "比赛ID": "1468",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "OTERIA Cyber Cup #4",
+        "比赛时间": "2026-12-12 17:00:00 - 2026-12-13 01:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3505.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://www.oteria-cyber-cup.fr/",
+        "比赛标志": "",
+        "比赛权重": "0",
+        "赛事主办": "OteriHack (https://ctftime.org/team/190074)",
+        "比赛ID": "1740",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "SecurITy Challenge - VianuCTF 2026 Qualifiers",
+        "比赛时间": "2026-12-12 18:00:00 - 2026-12-13 18:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3524.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://vianuhack.club/",
+        "比赛标志": "https://ctftime.org/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2.png",
+        "比赛权重": "0",
+        "赛事主办": "vianu_hack (https://ctftime.org/team/379530)",
+        "比赛ID": "1458",
         "比赛状态": "nowrunning"
     },
     {
