@@ -60,6 +60,18 @@
         "比赛状态": "oncoming"
     },
     {
+        "比赛名称": "Synchrony Infosec University Hackathon 2026",
+        "比赛时间": "2026-12-20 08:00:00 - 2027-01-03 08:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3537.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://syfinfosechackathon.org/",
+        "比赛标志": "",
+        "比赛权重": "0",
+        "赛事主办": "Synchrony Infosec University Hackathon (https://ctftime.org/team/412036)",
+        "比赛ID": "1451",
+        "比赛状态": "oncoming"
+    },
+    {
         "比赛名称": "idktheCTF 2026",
         "比赛时间": "2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8",
         "添加日历": "https://ctftime.org/event/3429.ics",
@@ -120,6 +132,18 @@
         "比赛状态": "oncoming"
     },
     {
+        "比赛名称": "BearcatCTF 2027",
+        "比赛时间": "2027-01-07 01:00:00 - 2027-01-08 01:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3542.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://bearcatctf.io/",
+        "比赛标志": "https://ctftime.org/media/events/bearcat27_logo_1.png",
+        "比赛权重": "0.00",
+        "赛事主办": "Cyber@UC (https://ctftime.org/team/87727)",
+        "比赛ID": "1032",
+        "比赛状态": "oncoming"
+    },
+    {
         "比赛名称": "UofTCTF 2027",
         "比赛时间": "2027-01-09 08:00:00 - 2027-01-11 08:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3508.ics",
@@ -129,6 +153,18 @@
         "比赛权重": "50.00",
         "赛事主办": "UofTCTF (https://ctftime.org/team/139261)",
         "比赛ID": "1052",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "JordanSec CTF 2027",
+        "比赛时间": "2027-01-15 20:00:00 - 2027-01-16 20:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3514.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://ctf.jordansec.org/",
+        "比赛标志": "https://ctftime.org/media/events/ee508b4ffc1461ffdd47b5506b942aac.jpg",
+        "比赛权重": "0.00",
+        "赛事主办": "JordanSec (https://ctftime.org/team/260705)",
+        "比赛ID": "1735",
         "比赛状态": "oncoming"
     },
     {
@@ -240,18 +276,6 @@
         "比赛状态": "oncoming"
     },
     {
-        "比赛名称": "niteCTF 2026",
-        "比赛时间": "2026-12-11 20:00:00 - 2026-12-13 20:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3367.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://nitectf.cryptonitemit.in/",
-        "比赛标志": "https://ctftime.org/media/events/nitectf_logo.png",
-        "比赛权重": "59.00",
-        "赛事主办": "Cryptonite (https://ctftime.org/team/62713)",
-        "比赛ID": "663",
-        "比赛状态": "nowrunning"
-    },
-    {
         "比赛名称": "SecurITy Challenge - VianuCTF 2026 Qualifiers",
         "比赛时间": "2026-12-12 18:00:00 - 2026-12-13 18:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3524.ics",
@@ -300,13 +324,25 @@
         "比赛状态": "past"
     },
     {
+        "比赛名称": "niteCTF 2026",
+        "比赛时间": "2026-12-11 20:00:00 - 2026-12-13 20:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3367.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://nitectf.cryptonitemit.in/",
+        "比赛标志": "https://ctftime.org/media/events/nitectf_logo.png",
+        "比赛权重": "59.00",
+        "赛事主办": "Cryptonite (https://ctftime.org/team/62713)",
+        "比赛ID": "663",
+        "比赛状态": "past"
+    },
+    {
         "比赛名称": "Human vs Machine 01",
         "比赛时间": "2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3519.ics",
         "比赛形式": "Jeopardy",
         "比赛链接": "https://ctf.openpandora.tech/",
         "比赛标志": "",
-        "比赛权重": "0",
+        "比赛权重": "23.44",
         "赛事主办": "Little Hot Peppers (https://ctftime.org/team/454278)",
         "比赛ID": "1773",
         "比赛状态": "past"
@@ -330,7 +366,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "https://x3c.tf/",
         "比赛标志": "https://ctftime.org/media/events/x3_26_logo_square_v2.png",
-        "比赛权重": "0",
+        "比赛权重": "24.45",
         "赛事主办": "x3CTF (https://ctftime.org/team/309820)",
         "比赛ID": "1153",
         "比赛状态": "past"
@@ -342,7 +378,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "https://tuctf.com/",
         "比赛标志": "https://ctftime.org/media/events/tuctf.png",
-        "比赛权重": "0",
+        "比赛权重": "30.27",
         "赛事主办": "ascii overflow (https://ctftime.org/team/15360)",
         "比赛ID": "147",
         "比赛状态": "past"
@@ -1437,18 +1473,6 @@
         "比赛权重": "0.00",
         "赛事主办": "Sunway Cybersecurity Club (https://ctftime.org/team/441392)",
         "比赛ID": "1645",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "TFC CTF 2026",
-        "比赛时间": "2026-09-05 18:00:00 - 2026-09-06 18:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3344.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.thefewchosen.com/",
-        "比赛标志": "https://ctftime.org/media/events/discord_logo_big.png",
-        "比赛权重": "77.08",
-        "赛事主办": "The Few Chosen (https://ctftime.org/team/140885)",
-        "比赛ID": "696",
         "比赛状态": "past"
     }
 ]
