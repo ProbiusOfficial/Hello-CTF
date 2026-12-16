@@ -60,18 +60,6 @@
         "比赛状态": "oncoming"
     },
     {
-        "比赛名称": "Synchrony Infosec University Hackathon 2026",
-        "比赛时间": "2026-12-20 08:00:00 - 2027-01-03 08:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3537.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://syfinfosechackathon.org/",
-        "比赛标志": "",
-        "比赛权重": "0",
-        "赛事主办": "Synchrony Infosec University Hackathon (https://ctftime.org/team/412036)",
-        "比赛ID": "1451",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "idktheCTF 2026",
         "比赛时间": "2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8",
         "添加日历": "https://ctftime.org/event/3429.ics",
