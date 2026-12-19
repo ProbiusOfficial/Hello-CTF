@@ -111,6 +111,14 @@
                 "comp_time_end": "2026年10月11日 23:59",
                 "detail": "赛制/类型: 线下决赛（渗透测试+应急响应）\n地点：天津市大学软件学院（天津）",
                 "status": "已经结束"
+            },
+            {
+                "name": "第二届 OpenHarmony CTF 智能漏洞挖掘赛（决赛提交）",
+                "link": "https://thuctf.tsinghua.edu.cn/harmonyctf/games/2",
+                "comp_time_start": "2026年10月15日 09:00",
+                "comp_time_end": "2026年10月20日 09:00",
+                "detail": "赛制/类型: 线上提交（决赛阶段，120 小时）\n主办：OpenHarmony 项目群工作委员会、OpenHarmony 安全委员会；线上提交 10-15 09:00 至 10-20 09:00",
+                "status": "已经结束"
             }
         ]
     }

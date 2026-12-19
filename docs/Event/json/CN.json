@@ -17,14 +17,6 @@
                 "pending": true
             },
             {
-                "name": "Real World CTF 智能体挑战赛（第一届）",
-                "link": "https://realworldctf.cn/",
-                "comp_time_start": "2026年12月19日 10:00",
-                "comp_time_end": "2026年12月20日 22:00",
-                "detail": "赛制/类型: AI Agent 自主解题（线上，36 小时比赛窗口，每队最长 5 小时）\n第七届 Real World CTF 首次推出 Agent Challenge；报名截止 12-18 18:00；最晚 12-20 17:00 开始答题",
-                "status": "即将开始"
-            },
-            {
                 "name": "第二十届全国大学生信息安全竞赛（创新实践能力赛）暨第四届“长城杯”网数智安全大赛（防护赛）",
                 "link": "https://www.itsec.gov.cn/zxxw/202611/t20261112_282181.html",
                 "comp_time_start": "2026年12月27日 00:00",
@@ -41,12 +33,12 @@
                 "status": "即将开始"
             },
             {
-                "name": "第二届 OpenHarmony CTF 智能漏洞挖掘赛（决赛提交）",
-                "link": "https://thuctf.tsinghua.edu.cn/harmonyctf/games/2",
-                "comp_time_start": "2026年10月15日 09:00",
-                "comp_time_end": "2026年10月20日 09:00",
-                "detail": "赛制/类型: 线上提交（决赛阶段，120 小时）\n主办：OpenHarmony 项目群工作委员会、OpenHarmony 安全委员会；线上提交 10-15 09:00 至 10-20 09:00",
-                "status": "已经结束"
+                "name": "Real World CTF 智能体挑战赛（第一届）",
+                "link": "https://realworldctf.cn/",
+                "comp_time_start": "2026年12月19日 10:00",
+                "comp_time_end": "2026年12月20日 22:00",
+                "detail": "赛制/类型: AI Agent 自主解题（线上，36 小时比赛窗口，每队最长 5 小时）\n第七届 Real World CTF 首次推出 Agent Challenge；报名截止 12-18 18:00；最晚 12-20 17:00 开始答题",
+                "status": "正在进行"
             },
             {
                 "name": "BITs2CTF 2026（初赛）",
@@ -81,7 +73,7 @@
                 "status": "已经结束"
             }
         ],
-        "total": 10,
+        "total": 9,
         "page": 1,
         "size": 20
     },
