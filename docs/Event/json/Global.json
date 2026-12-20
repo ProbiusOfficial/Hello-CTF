@@ -1,46 +1,10 @@
 [
     {
-        "比赛名称": "Securinets CTF Finals 2026",
-        "比赛时间": "2026-12-19 16:00:00 - 2026-12-21 03:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3520.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.securinets.tn/",
-        "比赛标志": "https://ctftime.org/media/events/logo_141.png",
-        "比赛权重": "0.00",
-        "赛事主办": "Securinets (https://ctftime.org/team/5084)",
-        "比赛ID": "105",
-        "比赛状态": "oncoming"
-    },
-    {
-        "比赛名称": "Cyber Ninja CTF 2026 - BLACKOUT",
-        "比赛时间": "2026-12-19 17:00:00 - 2026-12-20 17:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3490.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://www.cyber-ninja-ctf.fr/",
-        "比赛标志": "https://ctftime.org/media/events/66a76ec5022678cdd16d2d5a_Design_sans_titre_14.png",
-        "比赛权重": "0",
-        "赛事主办": "OteriHack (https://ctftime.org/team/190074)",
-        "比赛ID": "1739",
-        "比赛状态": "oncoming"
-    },
-    {
-        "比赛名称": "BackdoorCTF 2026",
-        "比赛时间": "2026-12-19 20:00:00 - 2026-12-20 20:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3472.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://backdoor.infoseciitr.in/",
-        "比赛标志": "https://ctftime.org/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png",
-        "比赛权重": "77.38",
-        "赛事主办": "InfoSecIITR (https://ctftime.org/team/16691)",
-        "比赛ID": "49",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "Sherlock'd CTF 2026 Qualifiers",
         "比赛时间": "2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3543.ics",
         "比赛形式": "Jeopardy",
-        "比赛链接": "https://sherlockdgdg.vercel.app/",
+        "比赛链接": "https://sherlockd.gdgrvce.club/",
         "比赛标志": "https://ctftime.org/media/events/gdg-logo_21_1.png",
         "比赛权重": "0.00",
         "赛事主办": "GDG RVCE (https://ctftime.org/team/450860)",
@@ -72,6 +36,18 @@
         "比赛状态": "oncoming"
     },
     {
+        "比赛名称": "BYPASS CTF 2026–27 Qualifiers",
+        "比赛时间": "2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3548.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://bypassctf.isdf.tech/",
+        "比赛标志": "https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png",
+        "比赛权重": "0.00",
+        "赛事主办": "ISDF AIT (https://ctftime.org/team/418683)",
+        "比赛ID": "1471",
+        "比赛状态": "oncoming"
+    },
+    {
         "比赛名称": "ASIS CTF Finals 2026",
         "比赛时间": "2026-12-27 22:00:00 - 2026-12-28 22:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3062.ics",
@@ -93,6 +69,18 @@
         "比赛权重": "0.00",
         "赛事主办": "pothloe cft (https://ctftime.org/team/454659)",
         "比赛ID": "1764",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "AutoReply CTF 2026",
+        "比赛时间": "2026-12-28 17:00:00 - 2026-12-29 17:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3547.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://autoreplypro.xyz/",
+        "比赛标志": "https://ctftime.org/media/events/ceeb4dc19ecf5855734c55a406357f8c.jpg",
+        "比赛权重": "0",
+        "赛事主办": "Auto Reply (https://ctftime.org/team/458537)",
+        "比赛ID": "1794",
         "比赛状态": "oncoming"
     },
     {
@@ -125,7 +113,7 @@
         "添加日历": "https://ctftime.org/event/3542.ics",
         "比赛形式": "Jeopardy",
         "比赛链接": "https://bearcatctf.io/",
-        "比赛标志": "https://ctftime.org/media/events/bearcat27_logo_1.png",
+        "比赛标志": "https://ctftime.org/media/events/bearcat27_logo_2.png",
         "比赛权重": "0.00",
         "赛事主办": "Cyber@UC (https://ctftime.org/team/87727)",
         "比赛ID": "1032",
@@ -141,6 +129,18 @@
         "比赛权重": "50.00",
         "赛事主办": "UofTCTF (https://ctftime.org/team/139261)",
         "比赛ID": "1052",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "New Year CTF 2027",
+        "比赛时间": "2027-01-09 17:00:00 - 2027-01-10 17:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3549.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "http://ctf-spcs.mf.grsu.by/",
+        "比赛标志": "https://ctftime.org/media/events/NY2026_3.jpg",
+        "比赛权重": "29.68",
+        "赛事主办": "Beavers0 (https://ctftime.org/team/269281)",
+        "比赛ID": "1066",
         "比赛状态": "oncoming"
     },
     {
@@ -165,6 +165,18 @@
         "比赛权重": "0.00",
         "赛事主办": "Rare Byte Hub (https://ctftime.org/team/445438)",
         "比赛ID": "1793",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "Black Owl 2027 - Parcours initié",
+        "比赛时间": "2027-01-16 20:30:00 - 2027-01-17 00:30:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3546.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://blackowl.fr/",
+        "比赛标志": "https://ctftime.org/media/events/black-polytech-5.fw.png",
+        "比赛权重": "0.00",
+        "赛事主办": "PolyBreach (https://ctftime.org/team/459187)",
+        "比赛ID": "1798",
         "比赛状态": "oncoming"
     },
     {
@@ -216,6 +228,18 @@
         "比赛状态": "oncoming"
     },
     {
+        "比赛名称": "HackDay 2027 - Qualifications",
+        "比赛时间": "2027-01-30 03:00:00 - 2027-02-01 03:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3538.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://hackday.fr/",
+        "比赛标志": "https://ctftime.org/media/events/Logo_HackDay_2027_v2.png",
+        "比赛权重": "0",
+        "赛事主办": "HackDayCTF (https://ctftime.org/team/277562)",
+        "比赛ID": "1060",
+        "比赛状态": "oncoming"
+    },
+    {
         "比赛名称": "BITSCTF 2027",
         "比赛时间": "2027-02-05 14:30:00 - 2027-02-07 14:30:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3533.ics",
@@ -240,6 +264,18 @@
         "比赛状态": "oncoming"
     },
     {
+        "比赛名称": "GCC CTF 2027",
+        "比赛时间": "2027-02-21 04:00:00 - 2027-02-21 14:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3550.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://ctf.gcc-ensibs.fr/",
+        "比赛标志": "https://ctftime.org/media/events/Logo_GCC_White_Font_1.png",
+        "比赛权重": "0.00",
+        "赛事主办": "Galette Cidre CTF (https://ctftime.org/team/246488)",
+        "比赛ID": "1062",
+        "比赛状态": "oncoming"
+    },
+    {
         "比赛名称": "NullOrigin CTF Qualifier 2027: Space Edition",
         "比赛时间": "2027-02-27 12:30:00 - 2027-02-28 00:30:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3528.ics",
@@ -261,6 +297,18 @@
         "比赛权重": "31.47",
         "赛事主办": "EHAX (https://ctftime.org/team/270643)",
         "比赛ID": "1244",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "HackDay 2027 - Finale",
+        "比赛时间": "2027-03-13 03:00:00 - 2027-03-14 03:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3539.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://hackday.fr/",
+        "比赛标志": "https://ctftime.org/media/events/Logo_HackDay_2027_v2_1.png",
+        "比赛权重": "0.00",
+        "赛事主办": "HackDayCTF (https://ctftime.org/team/277562)",
+        "比赛ID": "1060",
         "比赛状态": "oncoming"
     },
     {
@@ -312,15 +360,39 @@
         "比赛状态": "oncoming"
     },
     {
-        "比赛名称": "BSides Algiers 2026",
-        "比赛时间": "2026-12-18 03:00:00 - 2026-12-19 15:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3475.ics",
+        "比赛名称": "Securinets CTF Finals 2026",
+        "比赛时间": "2026-12-19 16:00:00 - 2026-12-21 03:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3520.ics",
         "比赛形式": "Jeopardy",
-        "比赛链接": "https://bsides.shellmates.club/",
-        "比赛标志": "https://ctftime.org/media/events/image_1.jpg",
-        "比赛权重": "22.90",
-        "赛事主办": "sarrus (https://ctftime.org/team/393723)",
-        "比赛ID": "527",
+        "比赛链接": "https://ctf.securinets.tn/",
+        "比赛标志": "https://ctftime.org/media/events/logo_141.png",
+        "比赛权重": "0.00",
+        "赛事主办": "Securinets (https://ctftime.org/team/5084)",
+        "比赛ID": "105",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "Cyber Ninja CTF 2026 - BLACKOUT",
+        "比赛时间": "2026-12-19 17:00:00 - 2026-12-20 17:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3490.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://www.cyber-ninja-ctf.fr/",
+        "比赛标志": "https://ctftime.org/media/events/66a76ec5022678cdd16d2d5a_Design_sans_titre_14.png",
+        "比赛权重": "0",
+        "赛事主办": "OteriHack (https://ctftime.org/team/190074)",
+        "比赛ID": "1739",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "BackdoorCTF 2026",
+        "比赛时间": "2026-12-19 20:00:00 - 2026-12-20 20:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3472.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://backdoor.infoseciitr.in/",
+        "比赛标志": "https://ctftime.org/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png",
+        "比赛权重": "77.38",
+        "赛事主办": "InfoSecIITR (https://ctftime.org/team/16691)",
+        "比赛ID": "49",
         "比赛状态": "nowrunning"
     },
     {
@@ -333,6 +405,18 @@
         "比赛权重": "0.00",
         "赛事主办": "OffSec UAE Chapter (https://ctftime.org/team/457856)",
         "比赛ID": "1784",
+        "比赛状态": "past"
+    },
+    {
+        "比赛名称": "BSides Algiers 2026",
+        "比赛时间": "2026-12-18 03:00:00 - 2026-12-19 15:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3475.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://bsides.shellmates.club/",
+        "比赛标志": "https://ctftime.org/media/events/image_1.jpg",
+        "比赛权重": "22.90",
+        "赛事主办": "sarrus (https://ctftime.org/team/393723)",
+        "比赛ID": "527",
         "比赛状态": "past"
     },
     {
@@ -1509,18 +1593,6 @@
         "比赛权重": "0.00",
         "赛事主办": "0xL4ugh (https://ctftime.org/team/132776)",
         "比赛ID": "1400",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "K17 CTF 2026",
-        "比赛时间": "2026-09-11 18:00:00 - 2026-09-13 18:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3145.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://scoreboard.k17ctf.secso.cc/",
-        "比赛标志": "https://ctftime.org/media/events/k17_logo_draft_square.png",
-        "比赛权重": "24.83",
-        "赛事主办": "K17 (https://ctftime.org/team/17058)",
-        "比赛ID": "1385",
         "比赛状态": "past"
     }
 ]
