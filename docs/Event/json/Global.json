@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "Sherlock'd CTF 2026 Qualifiers",
-        "比赛时间": "2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3543.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://sherlockd.gdgrvce.club/",
-        "比赛标志": "https://ctftime.org/media/events/gdg-logo_21_1.png",
-        "比赛权重": "0.00",
-        "赛事主办": "GDG RVCE (https://ctftime.org/team/450860)",
-        "比赛ID": "1791",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "Operacion Carbon 2026",
         "比赛时间": "2026-12-25 16:00:00 - 2026-12-28 06:59:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3540.ics",
@@ -40,7 +28,7 @@
         "比赛时间": "2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3548.ics",
         "比赛形式": "Jeopardy",
-        "比赛链接": "https://bypassctf.isdf.tech/",
+        "比赛链接": "https://unstop.com/o/Yj1aRyi",
         "比赛标志": "https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png",
         "比赛权重": "0.00",
         "赛事主办": "ISDF AIT (https://ctftime.org/team/418683)",
@@ -360,28 +348,16 @@
         "比赛状态": "oncoming"
     },
     {
-        "比赛名称": "Securinets CTF Finals 2026",
-        "比赛时间": "2026-12-19 16:00:00 - 2026-12-21 03:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3520.ics",
+        "比赛名称": "Sherlock'd CTF 2026 Qualifiers",
+        "比赛时间": "2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3543.ics",
         "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.securinets.tn/",
-        "比赛标志": "https://ctftime.org/media/events/logo_141.png",
-        "比赛权重": "0.00",
-        "赛事主办": "Securinets (https://ctftime.org/team/5084)",
-        "比赛ID": "105",
-        "比赛状态": "nowrunning"
-    },
-    {
-        "比赛名称": "Cyber Ninja CTF 2026 - BLACKOUT",
-        "比赛时间": "2026-12-19 17:00:00 - 2026-12-20 17:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3490.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://www.cyber-ninja-ctf.fr/",
-        "比赛标志": "https://ctftime.org/media/events/66a76ec5022678cdd16d2d5a_Design_sans_titre_14.png",
+        "比赛链接": "https://sherlockd.gdgrvce.club/",
+        "比赛标志": "https://ctftime.org/media/events/gdg-logo_21_1.png",
         "比赛权重": "0",
-        "赛事主办": "OteriHack (https://ctftime.org/team/190074)",
-        "比赛ID": "1739",
-        "比赛状态": "nowrunning"
+        "赛事主办": "GDG RVCE (https://ctftime.org/team/450860)",
+        "比赛ID": "1791",
+        "比赛状态": "past"
     },
     {
         "比赛名称": "BackdoorCTF 2026",
@@ -393,7 +369,31 @@
         "比赛权重": "77.38",
         "赛事主办": "InfoSecIITR (https://ctftime.org/team/16691)",
         "比赛ID": "49",
-        "比赛状态": "nowrunning"
+        "比赛状态": "past"
+    },
+    {
+        "比赛名称": "Cyber Ninja CTF 2026 - BLACKOUT",
+        "比赛时间": "2026-12-19 17:00:00 - 2026-12-20 17:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3490.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://www.cyber-ninja-ctf.fr/",
+        "比赛标志": "https://ctftime.org/media/events/66a76ec5022678cdd16d2d5a_Design_sans_titre_14.png",
+        "比赛权重": "0",
+        "赛事主办": "OteriHack (https://ctftime.org/team/190074)",
+        "比赛ID": "1739",
+        "比赛状态": "past"
+    },
+    {
+        "比赛名称": "Securinets CTF Finals 2026",
+        "比赛时间": "2026-12-19 16:00:00 - 2026-12-21 03:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3520.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://ctf.securinets.tn/",
+        "比赛标志": "https://ctftime.org/media/events/logo_141.png",
+        "比赛权重": "0.00",
+        "赛事主办": "Securinets (https://ctftime.org/team/5084)",
+        "比赛ID": "105",
+        "比赛状态": "past"
     },
     {
         "比赛名称": "Root the Night: OffSec Dubai Chapter CTF 2026",
@@ -1545,54 +1545,6 @@
         "比赛权重": "69.75",
         "赛事主办": "CCSIR.org (https://ctftime.org/team/9831)",
         "比赛ID": "73",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "NullOrigin CTF Qualifiers",
-        "比赛时间": "2026-09-18 12:30:00 - 2026-09-19 00:30:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3346.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://nullorigin.cyberhx.com/",
-        "比赛标志": "https://ctftime.org/media/events/722217335_18086037686297664_317017320748858629_n.jpg",
-        "比赛权重": "25.00",
-        "赛事主办": "CyberXoX (https://ctftime.org/team/374041)",
-        "比赛ID": "1633",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "VolgaCTF 2026 Final",
-        "比赛时间": "2026-09-17 13:00:00 - 2026-09-17 23:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3265.ics",
-        "比赛形式": "Attack-Defense",
-        "比赛链接": "https://volgactf.ru/en/volgactf-2026/final/",
-        "比赛标志": "https://ctftime.org/media/events/volgactf_2026_logo.png",
-        "比赛权重": "25.00",
-        "赛事主办": "VolgaCTF.org (https://ctftime.org/team/27094)",
-        "比赛ID": "53",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "PwnSec CTF 2026",
-        "比赛时间": "2026-09-12 22:00:00 - 2026-09-13 22:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3159.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://pwnsec.ctf.ae/",
-        "比赛标志": "https://ctftime.org/media/events/pwnsec_square_gradient_512.png",
-        "比赛权重": "33.89",
-        "赛事主办": "PwnSec (https://ctftime.org/team/28797)",
-        "比赛ID": "1150",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "CAT CTF 26",
-        "比赛时间": "2026-09-11 20:00:00 - 2026-09-12 20:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3360.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.catreloaded.org/",
-        "比赛标志": "https://ctftime.org/media/events/0e9402efa19b3a103472f4f94b47f442_1_1.png",
-        "比赛权重": "0.00",
-        "赛事主办": "0xL4ugh (https://ctftime.org/team/132776)",
-        "比赛ID": "1400",
         "比赛状态": "past"
     }
 ]

@@ -33,14 +33,6 @@
                 "status": "即将开始"
             },
             {
-                "name": "Real World CTF 智能体挑战赛（第一届）",
-                "link": "https://realworldctf.cn/",
-                "comp_time_start": "2026年12月19日 10:00",
-                "comp_time_end": "2026年12月20日 22:00",
-                "detail": "赛制/类型: AI Agent 自主解题（线上，36 小时比赛窗口，每队最长 5 小时）\n第七届 Real World CTF 首次推出 Agent Challenge；报名截止 12-18 18:00；最晚 12-20 17:00 开始答题",
-                "status": "正在进行"
-            },
-            {
                 "name": "BITs2CTF 2026（初赛）",
                 "link": "https://zone.ci/secarticles/wx/553536.html",
                 "comp_time_start": "2026年10月24日 10:00",
@@ -70,6 +62,14 @@
                 "comp_time_start": "2026年12月12日 09:00",
                 "comp_time_end": "2026年12月12日 17:00",
                 "detail": "赛制/类型: 线上挑战赛（理论 + CTF）\n主办：河南省计算机学会、河南省网络空间安全协会；报名截止 12-10 18:00；仅限河南省内高校，3 人一队、不可跨校组队；12-12 19:00 前提交 WP",
+                "status": "已经结束"
+            },
+            {
+                "name": "Real World CTF 智能体挑战赛（第一届）",
+                "link": "https://realworldctf.cn/",
+                "comp_time_start": "2026年12月19日 10:00",
+                "comp_time_end": "2026年12月20日 22:00",
+                "detail": "赛制/类型: AI Agent 自主解题（线上，36 小时比赛窗口，每队最长 5 小时）\n第七届 Real World CTF 首次推出 Agent Challenge；报名截止 12-18 18:00；最晚 12-20 17:00 开始答题",
                 "status": "已经结束"
             }
         ],
