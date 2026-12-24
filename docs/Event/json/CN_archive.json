@@ -119,6 +119,14 @@
                 "comp_time_end": "2026年10月20日 09:00",
                 "detail": "赛制/类型: 线上提交（决赛阶段，120 小时）\n主办：OpenHarmony 项目群工作委员会、OpenHarmony 安全委员会；线上提交 10-15 09:00 至 10-20 09:00",
                 "status": "已经结束"
+            },
+            {
+                "name": "BITs2CTF 2026（初赛）",
+                "link": "https://zone.ci/secarticles/wx/553536.html",
+                "comp_time_start": "2026年10月24日 10:00",
+                "comp_time_end": "2026年10月25日 10:00",
+                "detail": "赛制/类型: 线上Jeopardy解题赛（初赛，24h）\n主办：北京理工大学 BITs2Sys 战队；校级学科竞赛",
+                "status": "已经结束"
             }
         ]
     }

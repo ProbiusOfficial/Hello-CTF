@@ -33,14 +33,6 @@
                 "status": "即将开始"
             },
             {
-                "name": "BITs2CTF 2026（初赛）",
-                "link": "https://zone.ci/secarticles/wx/553536.html",
-                "comp_time_start": "2026年10月24日 10:00",
-                "comp_time_end": "2026年10月25日 10:00",
-                "detail": "赛制/类型: 线上Jeopardy解题赛（初赛，24h）\n主办：北京理工大学 BITs2Sys 战队；校级学科竞赛",
-                "status": "已经结束"
-            },
-            {
                 "name": "BITs2CTF 2026（决赛）",
                 "link": "https://zone.ci/secarticles/wx/553536.html",
                 "comp_time_start": "2026年11月01日 09:00",
@@ -73,7 +65,7 @@
                 "status": "已经结束"
             }
         ],
-        "total": 9,
+        "total": 8,
         "page": 1,
         "size": 20
     },
