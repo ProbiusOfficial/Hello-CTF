@@ -12,7 +12,19 @@
         "比赛状态": "oncoming"
     },
     {
-        "比赛名称": "idktheCTF 2026",
+        "比赛名称": "RE:UN10N CTF - Expedition Version",
+        "比赛时间": "2026-12-25 21:00:00 - 2026-12-26 21:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3554.ics",
+        "比赛形式": "Hack quest",
+        "比赛链接": "https://reun10n.2026.ctf.onl/",
+        "比赛标志": "https://ctftime.org/media/events/2026.jpeg",
+        "比赛权重": "0",
+        "赛事主办": "RE:UN10N (https://ctftime.org/team/307413)",
+        "比赛ID": "1797",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "idktheCTF 2026 [$40,000 in prizes!]",
         "比赛时间": "2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8",
         "添加日历": "https://ctftime.org/event/3429.ics",
         "比赛形式": "Jeopardy",
@@ -60,7 +72,7 @@
         "比赛状态": "oncoming"
     },
     {
-        "比赛名称": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
+        "比赛名称": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
         "比赛时间": "2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3511.ics",
         "比赛形式": "Jeopardy",
@@ -69,6 +81,18 @@
         "比赛权重": "0.00",
         "赛事主办": "OxV01D (https://ctftime.org/team/427687)",
         "比赛ID": "1766",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "RedRoom",
+        "比赛时间": "2026-12-30 21:00:00 - 2026-12-31 21:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3564.ics",
+        "比赛形式": "Attack-Defense",
+        "比赛链接": "https://red-room-website.vercel.app/",
+        "比赛标志": "https://ctftime.org/media/events/redroom-logo-dark.jpg",
+        "比赛权重": "0",
+        "赛事主办": "Securinets_ISITCom (https://ctftime.org/team/459275)",
+        "比赛ID": "1804",
         "比赛状态": "oncoming"
     },
     {
@@ -141,6 +165,18 @@
         "比赛权重": "0.00",
         "赛事主办": "PolyBreach (https://ctftime.org/team/459187)",
         "比赛ID": "1798",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "KnightCTF 2027",
+        "比赛时间": "2027-01-20 23:00:00 - 2027-01-21 23:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3562.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://2027.knightctf.com/",
+        "比赛标志": "https://ctftime.org/media/events/knightctf-logo_1.png",
+        "比赛权重": "27.68",
+        "赛事主办": "Knight Squad (https://ctftime.org/team/141739)",
+        "比赛ID": "721",
         "比赛状态": "oncoming"
     },
     {
@@ -720,18 +756,6 @@
         "比赛状态": "past"
     },
     {
-        "比赛名称": "h4ckc0n 2026",
-        "比赛时间": "2026-11-14 23:30:00 - 2026-11-15 23:30:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3464.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "http://h4ckc0n.centralindia.cloudapp.azure.com/",
-        "比赛标志": "https://ctftime.org/media/events/images_1.jpeg",
-        "比赛权重": "24.23",
-        "赛事主办": "d4rkc0de (https://ctftime.org/team/15154)",
-        "比赛ID": "115",
-        "比赛状态": "past"
-    },
-    {
         "比赛名称": "InIt CTF",
         "比赛时间": "2026-11-14 23:30:00 - 2026-11-15 07:30:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3467.ics",
@@ -741,6 +765,18 @@
         "比赛权重": "0",
         "赛事主办": "Hackers_In_India (https://ctftime.org/team/448862)",
         "比赛ID": "1716",
+        "比赛状态": "past"
+    },
+    {
+        "比赛名称": "h4ckc0n 2026",
+        "比赛时间": "2026-11-14 23:30:00 - 2026-11-15 23:30:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3464.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "http://h4ckc0n.centralindia.cloudapp.azure.com/",
+        "比赛标志": "https://ctftime.org/media/events/images_1.jpeg",
+        "比赛权重": "24.23",
+        "赛事主办": "d4rkc0de (https://ctftime.org/team/15154)",
+        "比赛ID": "115",
         "比赛状态": "past"
     },
     {
