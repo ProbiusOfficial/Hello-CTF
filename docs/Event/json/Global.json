@@ -1,46 +1,10 @@
 [
     {
-        "比赛名称": "Operacion Carbon 2026",
-        "比赛时间": "2026-12-25 16:00:00 - 2026-12-28 06:59:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3540.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://operacioncarbon.elhackeretico.com/",
-        "比赛标志": "https://ctftime.org/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg",
-        "比赛权重": "0",
-        "赛事主办": "elhackereticoAI (https://ctftime.org/team/456711)",
-        "比赛ID": "1777",
-        "比赛状态": "oncoming"
-    },
-    {
-        "比赛名称": "RE:UN10N CTF - Expedition Version",
-        "比赛时间": "2026-12-25 21:00:00 - 2026-12-26 21:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3554.ics",
-        "比赛形式": "Hack quest",
-        "比赛链接": "https://reun10n.2026.ctf.onl/",
-        "比赛标志": "https://ctftime.org/media/events/2026.jpeg",
-        "比赛权重": "0",
-        "赛事主办": "RE:UN10N (https://ctftime.org/team/307413)",
-        "比赛ID": "1797",
-        "比赛状态": "oncoming"
-    },
-    {
-        "比赛名称": "idktheCTF 2026 [$40,000 in prizes!]",
-        "比赛时间": "2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8",
-        "添加日历": "https://ctftime.org/event/3429.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "http://ctf.idktheflag.sh/",
-        "比赛标志": "https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png",
-        "比赛权重": "0.00",
-        "赛事主办": "idktheflag (https://ctftime.org/team/419270)",
-        "比赛ID": "1607",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "BYPASS CTF 2026–27 Qualifiers",
         "比赛时间": "2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3548.ics",
         "比赛形式": "Jeopardy",
-        "比赛链接": "https://unstop.com/o/Yj1aRyi",
+        "比赛链接": "https://bypassctf.isdf.tech/",
         "比赛标志": "https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png",
         "比赛权重": "0.00",
         "赛事主办": "ISDF AIT (https://ctftime.org/team/418683)",
@@ -192,6 +156,18 @@
         "比赛状态": "oncoming"
     },
     {
+        "比赛名称": "LNMHACKS CTF 2027",
+        "比赛时间": "2027-01-22 08:00:00 - 2027-01-24 08:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3496.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://lnmhacks.live/",
+        "比赛标志": "https://ctftime.org/media/events/logo_140.png",
+        "比赛权重": "0.00",
+        "赛事主办": "u3fi (https://ctftime.org/team/217084)",
+        "比赛ID": "1474",
+        "比赛状态": "oncoming"
+    },
+    {
         "比赛名称": "QUESTCON CTF 2027",
         "比赛时间": "2027-01-23 12:30:00 - 2027-01-24 12:30:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3545.ics",
@@ -261,6 +237,18 @@
         "比赛权重": "0.00",
         "赛事主办": "B3alth S3ciety (https://ctftime.org/team/433543)",
         "比赛ID": "1780",
+        "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "HackYCTF 2027",
+        "比赛时间": "2027-02-20 09:00:00 - 2027-02-21 09:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3563.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://ctf.hackyc.cc/",
+        "比赛标志": "",
+        "比赛权重": "0",
+        "赛事主办": "hackyc (https://ctftime.org/team/440389)",
+        "比赛ID": "1806",
         "比赛状态": "oncoming"
     },
     {
@@ -360,6 +348,18 @@
         "比赛状态": "oncoming"
     },
     {
+        "比赛名称": "VolgaCTF 2027 Qualifier",
+        "比赛时间": "2027-03-27 21:00:00 - 2027-03-28 21:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3565.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://volgactf.ru/en/volgactf-2027/qualifier/",
+        "比赛标志": "https://ctftime.org/media/events/volgactf_2026_logo_1.png",
+        "比赛权重": "0.00",
+        "赛事主办": "VolgaCTF.org (https://ctftime.org/team/27094)",
+        "比赛ID": "52",
+        "比赛状态": "oncoming"
+    },
+    {
         "比赛名称": "OmniCTF 2027 Quals",
         "比赛时间": "2027-07-02 23:00:00 - 2027-07-04 23:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3534.ics",
@@ -382,6 +382,42 @@
         "赛事主办": "OmniCYBR (https://ctftime.org/team/383015)",
         "比赛ID": "1412",
         "比赛状态": "oncoming"
+    },
+    {
+        "比赛名称": "Operacion Carbon 2026",
+        "比赛时间": "2026-12-25 16:00:00 - 2026-12-28 06:59:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3540.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://operacioncarbon.elhackeretico.com/",
+        "比赛标志": "https://ctftime.org/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg",
+        "比赛权重": "0",
+        "赛事主办": "elhackereticoAI (https://ctftime.org/team/456711)",
+        "比赛ID": "1777",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "RE:UN10N CTF - Expedition Version",
+        "比赛时间": "2026-12-25 21:00:00 - 2026-12-26 21:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3554.ics",
+        "比赛形式": "Hack quest",
+        "比赛链接": "https://reun10n.2026.ctf.onl/",
+        "比赛标志": "https://ctftime.org/media/events/2026.jpeg",
+        "比赛权重": "0",
+        "赛事主办": "RE:UN10N (https://ctftime.org/team/307413)",
+        "比赛ID": "1797",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "idktheCTF 2026 [$40,000 in prizes!]",
+        "比赛时间": "2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8",
+        "添加日历": "https://ctftime.org/event/3429.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "http://ctf.idktheflag.sh/",
+        "比赛标志": "https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png",
+        "比赛权重": "0",
+        "赛事主办": "idktheflag (https://ctftime.org/team/419270)",
+        "比赛ID": "1607",
+        "比赛状态": "nowrunning"
     },
     {
         "比赛名称": "Sherlock'd CTF 2026 Qualifiers",
