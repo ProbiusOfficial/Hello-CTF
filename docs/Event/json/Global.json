@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "BYPASS CTF 2026–27 Qualifiers",
-        "比赛时间": "2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3548.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://bypassctf.isdf.tech/",
-        "比赛标志": "https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png",
-        "比赛权重": "0.00",
-        "赛事主办": "ISDF AIT (https://ctftime.org/team/418683)",
-        "比赛ID": "1471",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "pothloe CTF 2026",
         "比赛时间": "2026-12-28 04:00:00 - 2026-12-30 04:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3516.ics",
@@ -396,18 +384,6 @@
         "比赛状态": "nowrunning"
     },
     {
-        "比赛名称": "RE:UN10N CTF - Expedition Version",
-        "比赛时间": "2026-12-25 21:00:00 - 2026-12-26 21:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3554.ics",
-        "比赛形式": "Hack quest",
-        "比赛链接": "https://reun10n.2026.ctf.onl/",
-        "比赛标志": "https://ctftime.org/media/events/2026.jpeg",
-        "比赛权重": "0",
-        "赛事主办": "RE:UN10N (https://ctftime.org/team/307413)",
-        "比赛ID": "1797",
-        "比赛状态": "nowrunning"
-    },
-    {
         "比赛名称": "idktheCTF 2026 [$40,000 in prizes!]",
         "比赛时间": "2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8",
         "添加日历": "https://ctftime.org/event/3429.ics",
@@ -418,6 +394,30 @@
         "赛事主办": "idktheflag (https://ctftime.org/team/419270)",
         "比赛ID": "1607",
         "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "BYPASS CTF 2026–27 Qualifiers",
+        "比赛时间": "2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3548.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://bypassctf.isdf.tech/",
+        "比赛标志": "https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png",
+        "比赛权重": "0",
+        "赛事主办": "ISDF AIT (https://ctftime.org/team/418683)",
+        "比赛ID": "1471",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "RE:UN10N CTF - Expedition Version",
+        "比赛时间": "2026-12-25 21:00:00 - 2026-12-26 21:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3554.ics",
+        "比赛形式": "Hack quest",
+        "比赛链接": "https://reun10n.2026.ctf.onl/",
+        "比赛标志": "https://ctftime.org/media/events/2026.jpeg",
+        "比赛权重": "0",
+        "赛事主办": "RE:UN10N (https://ctftime.org/team/307413)",
+        "比赛ID": "1797",
+        "比赛状态": "past"
     },
     {
         "比赛名称": "Sherlock'd CTF 2026 Qualifiers",
@@ -1605,18 +1605,6 @@
         "比赛权重": "10.93",
         "赛事主办": "NYUSEC (https://ctftime.org/team/439)",
         "比赛ID": "18",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "DefCamp Capture the Flag (D-CTF) 2026 Quals",
-        "比赛时间": "2026-09-18 18:00:00 - 2026-09-20 18:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3392.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://dctf26-quals.cyber-edu.co/",
-        "比赛标志": "https://ctftime.org/media/events/2c31f15c30b130055d9133f2390adf6c.jpg",
-        "比赛权重": "69.75",
-        "赛事主办": "CCSIR.org (https://ctftime.org/team/9831)",
-        "比赛ID": "73",
         "比赛状态": "past"
     }
 ]
