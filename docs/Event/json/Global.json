@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "pothloe CTF 2026",
-        "比赛时间": "2026-12-28 04:00:00 - 2026-12-30 04:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3516.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://pothloe.cc/",
-        "比赛标志": "",
-        "比赛权重": "0.00",
-        "赛事主办": "pothloe cft (https://ctftime.org/team/454659)",
-        "比赛ID": "1764",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "AutoReply CTF 2026",
         "比赛时间": "2026-12-28 17:00:00 - 2026-12-29 17:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3547.ics",
@@ -372,18 +360,6 @@
         "比赛状态": "oncoming"
     },
     {
-        "比赛名称": "Operacion Carbon 2026",
-        "比赛时间": "2026-12-25 16:00:00 - 2026-12-28 06:59:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3540.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://operacioncarbon.elhackeretico.com/",
-        "比赛标志": "https://ctftime.org/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg",
-        "比赛权重": "0",
-        "赛事主办": "elhackereticoAI (https://ctftime.org/team/456711)",
-        "比赛ID": "1777",
-        "比赛状态": "nowrunning"
-    },
-    {
         "比赛名称": "idktheCTF 2026 [$40,000 in prizes!]",
         "比赛时间": "2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8",
         "添加日历": "https://ctftime.org/event/3429.ics",
@@ -396,6 +372,18 @@
         "比赛状态": "nowrunning"
     },
     {
+        "比赛名称": "pothloe CTF 2026",
+        "比赛时间": "2026-12-28 04:00:00 - 2026-12-30 04:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3516.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://pothloe.cc/",
+        "比赛标志": "",
+        "比赛权重": "0",
+        "赛事主办": "pothloe cft (https://ctftime.org/team/454659)",
+        "比赛ID": "1764",
+        "比赛状态": "nowrunning"
+    },
+    {
         "比赛名称": "BYPASS CTF 2026–27 Qualifiers",
         "比赛时间": "2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3548.ics",
@@ -405,7 +393,7 @@
         "比赛权重": "0",
         "赛事主办": "ISDF AIT (https://ctftime.org/team/418683)",
         "比赛ID": "1471",
-        "比赛状态": "nowrunning"
+        "比赛状态": "past"
     },
     {
         "比赛名称": "RE:UN10N CTF - Expedition Version",
@@ -420,13 +408,25 @@
         "比赛状态": "past"
     },
     {
+        "比赛名称": "Operacion Carbon 2026",
+        "比赛时间": "2026-12-25 16:00:00 - 2026-12-28 06:59:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3540.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://operacioncarbon.elhackeretico.com/",
+        "比赛标志": "https://ctftime.org/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg",
+        "比赛权重": "0",
+        "赛事主办": "elhackereticoAI (https://ctftime.org/team/456711)",
+        "比赛ID": "1777",
+        "比赛状态": "past"
+    },
+    {
         "比赛名称": "Sherlock'd CTF 2026 Qualifiers",
         "比赛时间": "2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3543.ics",
         "比赛形式": "Jeopardy",
         "比赛链接": "https://sherlockd.gdgrvce.club/",
         "比赛标志": "https://ctftime.org/media/events/gdg-logo_21_1.png",
-        "比赛权重": "0",
+        "比赛权重": "24.95",
         "赛事主办": "GDG RVCE (https://ctftime.org/team/450860)",
         "比赛ID": "1791",
         "比赛状态": "past"
@@ -1581,30 +1581,6 @@
         "比赛权重": "0.00",
         "赛事主办": "DIV0-N0H4TS (https://ctftime.org/team/354275)",
         "比赛ID": "1183",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "Haruulzangi CTF 2026 Semi-Final",
-        "比赛时间": "2026-09-19 10:00:00 - 2026-09-19 16:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3431.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://2026.haruulzangi.mn/",
-        "比赛标志": "https://ctftime.org/media/events/haruul_zangi_logo_updated_3.png",
-        "比赛权重": "0.00",
-        "赛事主办": "haruulzangi-organizers (https://ctftime.org/team/266812)",
-        "比赛ID": "985",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "CSAW CTF Qualification Round 2026",
-        "比赛时间": "2026-09-19 00:00:00 - 2026-09-21 00:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3355.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.csaw.io/",
-        "比赛标志": "https://ctftime.org/media/events/csawlogo_1.png",
-        "比赛权重": "10.93",
-        "赛事主办": "NYUSEC (https://ctftime.org/team/439)",
-        "比赛ID": "18",
         "比赛状态": "past"
     }
 ]
