@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "AutoReply CTF 2026",
-        "比赛时间": "2026-12-28 17:00:00 - 2026-12-29 17:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3547.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://autoreplypro.xyz/",
-        "比赛标志": "https://ctftime.org/media/events/ceeb4dc19ecf5855734c55a406357f8c.jpg",
-        "比赛权重": "0",
-        "赛事主办": "Auto Reply (https://ctftime.org/team/458537)",
-        "比赛ID": "1794",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
         "比赛时间": "2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3511.ics",
@@ -113,7 +101,7 @@
         "添加日历": "https://ctftime.org/event/3562.ics",
         "比赛形式": "Jeopardy",
         "比赛链接": "https://2027.knightctf.com/",
-        "比赛标志": "https://ctftime.org/media/events/knightctf-logo_1.png",
+        "比赛标志": "https://ctftime.org/media/events/knightctf_logo_ctftime.png",
         "比赛权重": "27.68",
         "赛事主办": "Knight Squad (https://ctftime.org/team/141739)",
         "比赛ID": "721",
@@ -360,18 +348,6 @@
         "比赛状态": "oncoming"
     },
     {
-        "比赛名称": "idktheCTF 2026 [$40,000 in prizes!]",
-        "比赛时间": "2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8",
-        "添加日历": "https://ctftime.org/event/3429.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "http://ctf.idktheflag.sh/",
-        "比赛标志": "https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png",
-        "比赛权重": "0",
-        "赛事主办": "idktheflag (https://ctftime.org/team/419270)",
-        "比赛ID": "1607",
-        "比赛状态": "nowrunning"
-    },
-    {
         "比赛名称": "pothloe CTF 2026",
         "比赛时间": "2026-12-28 04:00:00 - 2026-12-30 04:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3516.ics",
@@ -384,6 +360,18 @@
         "比赛状态": "nowrunning"
     },
     {
+        "比赛名称": "AutoReply CTF 2026",
+        "比赛时间": "2026-12-28 17:00:00 - 2026-12-29 17:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3547.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://autoreplypro.xyz/",
+        "比赛标志": "https://ctftime.org/media/events/ceeb4dc19ecf5855734c55a406357f8c.jpg",
+        "比赛权重": "0",
+        "赛事主办": "Auto Reply (https://ctftime.org/team/458537)",
+        "比赛ID": "1794",
+        "比赛状态": "nowrunning"
+    },
+    {
         "比赛名称": "BYPASS CTF 2026–27 Qualifiers",
         "比赛时间": "2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3548.ics",
@@ -393,6 +381,18 @@
         "比赛权重": "0",
         "赛事主办": "ISDF AIT (https://ctftime.org/team/418683)",
         "比赛ID": "1471",
+        "比赛状态": "past"
+    },
+    {
+        "比赛名称": "idktheCTF 2026 [$40,000 in prizes!]",
+        "比赛时间": "2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8",
+        "添加日历": "https://ctftime.org/event/3429.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "http://ctf.idktheflag.sh/",
+        "比赛标志": "https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png",
+        "比赛权重": "0",
+        "赛事主办": "idktheflag (https://ctftime.org/team/419270)",
+        "比赛ID": "1607",
         "比赛状态": "past"
     },
     {
@@ -1569,18 +1569,6 @@
         "比赛权重": "23.42",
         "赛事主办": "WatchList CTF (https://ctftime.org/team/436923)",
         "比赛ID": "1614",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "Cyber League 2026 - Major",
-        "比赛时间": "2026-09-19 10:00:00 - 2026-09-20 10:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3412.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://cyberleague.co/",
-        "比赛标志": "",
-        "比赛权重": "0.00",
-        "赛事主办": "DIV0-N0H4TS (https://ctftime.org/team/354275)",
-        "比赛ID": "1183",
         "比赛状态": "past"
     }
 ]
