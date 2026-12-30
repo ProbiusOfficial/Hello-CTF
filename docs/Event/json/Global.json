@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
-        "比赛时间": "2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3511.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://voidteamjo.com/",
-        "比赛标志": "https://ctftime.org/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png",
-        "比赛权重": "0.00",
-        "赛事主办": "OxV01D (https://ctftime.org/team/427687)",
-        "比赛ID": "1766",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "RedRoom",
         "比赛时间": "2026-12-30 21:00:00 - 2026-12-31 21:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3564.ics",
@@ -348,15 +336,15 @@
         "比赛状态": "oncoming"
     },
     {
-        "比赛名称": "pothloe CTF 2026",
-        "比赛时间": "2026-12-28 04:00:00 - 2026-12-30 04:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3516.ics",
+        "比赛名称": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
+        "比赛时间": "2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3511.ics",
         "比赛形式": "Jeopardy",
-        "比赛链接": "https://pothloe.cc/",
-        "比赛标志": "",
+        "比赛链接": "https://voidteamjo.com/",
+        "比赛标志": "https://ctftime.org/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png",
         "比赛权重": "0",
-        "赛事主办": "pothloe cft (https://ctftime.org/team/454659)",
-        "比赛ID": "1764",
+        "赛事主办": "OxV01D (https://ctftime.org/team/427687)",
+        "比赛ID": "1766",
         "比赛状态": "nowrunning"
     },
     {
@@ -369,7 +357,19 @@
         "比赛权重": "0",
         "赛事主办": "Auto Reply (https://ctftime.org/team/458537)",
         "比赛ID": "1794",
-        "比赛状态": "nowrunning"
+        "比赛状态": "past"
+    },
+    {
+        "比赛名称": "pothloe CTF 2026",
+        "比赛时间": "2026-12-28 04:00:00 - 2026-12-30 04:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3516.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://pothloe.cc/",
+        "比赛标志": "",
+        "比赛权重": "0",
+        "赛事主办": "pothloe cft (https://ctftime.org/team/454659)",
+        "比赛ID": "1764",
+        "比赛状态": "past"
     },
     {
         "比赛名称": "BYPASS CTF 2026–27 Qualifiers",
@@ -1545,30 +1545,6 @@
         "比赛权重": "0.00",
         "赛事主办": "OmniCYBR (https://ctftime.org/team/383015)",
         "比赛ID": "1412",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "z0d1ak CTF Finals",
-        "比赛时间": "2026-09-19 11:30:00 - 2026-09-19 20:30:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3428.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.z0d1ak.org/",
-        "比赛标志": "https://ctftime.org/media/events/Zodiak_CTF_Logo_1.png",
-        "比赛权重": "0.00",
-        "赛事主办": "z0d1ak (https://ctftime.org/team/373452)",
-        "比赛ID": "1648",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "WATCHLIST",
-        "比赛时间": "2026-09-19 11:30:00 - 2026-09-20 11:30:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3326.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.xposedornot.com/",
-        "比赛标志": "https://ctftime.org/media/events/WatchList_Twitter_Profile.png",
-        "比赛权重": "23.42",
-        "赛事主办": "WatchList CTF (https://ctftime.org/team/436923)",
-        "比赛ID": "1614",
         "比赛状态": "past"
     }
 ]
