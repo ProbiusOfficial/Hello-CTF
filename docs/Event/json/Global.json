@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "RedRoom",
-        "比赛时间": "2026-12-30 21:00:00 - 2026-12-31 21:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3564.ics",
-        "比赛形式": "Attack-Defense",
-        "比赛链接": "https://red-room-website.vercel.app/",
-        "比赛标志": "https://ctftime.org/media/events/redroom-logo-dark.jpg",
-        "比赛权重": "0",
-        "赛事主办": "Securinets_ISITCom (https://ctftime.org/team/459275)",
-        "比赛ID": "1804",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "GaianSpace Perihelion CTF 2027",
         "比赛时间": "2027-01-03 02:00:00 - 2027-01-04 02:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3492.ics",
@@ -345,6 +333,18 @@
         "比赛权重": "0",
         "赛事主办": "OxV01D (https://ctftime.org/team/427687)",
         "比赛ID": "1766",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "RedRoom",
+        "比赛时间": "2026-12-30 21:00:00 - 2026-12-31 21:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3564.ics",
+        "比赛形式": "Attack-Defense",
+        "比赛链接": "https://red-room-website.vercel.app/",
+        "比赛标志": "https://ctftime.org/media/events/redroom-logo-dark.jpg",
+        "比赛权重": "0",
+        "赛事主办": "Securinets_ISITCom (https://ctftime.org/team/459275)",
+        "比赛ID": "1804",
         "比赛状态": "nowrunning"
     },
     {
