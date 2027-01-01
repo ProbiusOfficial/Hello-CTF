@@ -25,14 +25,6 @@
                 "status": "即将开始"
             },
             {
-                "name": "BITs2CTF 2026（决赛）",
-                "link": "https://zone.ci/secarticles/wx/553536.html",
-                "comp_time_start": "2026年11月01日 09:00",
-                "comp_time_end": "2026年11月01日 17:00",
-                "detail": "赛制/类型: 线下决赛\n地点：北京理工大学良乡校区（北京）",
-                "status": "已经结束"
-            },
-            {
                 "name": "第五届中国研究生网络安全创新大赛（实网对抗初赛）",
                 "link": "https://cpipc.acge.org.cn/cw/contestNews/detail/2c90800c8093eef401809d33b36f0652/2c9080199ed8b78d019ed96ceea21560",
                 "comp_time_start": "2026年11月14日 09:00",
@@ -65,7 +57,7 @@
                 "status": "已经结束"
             }
         ],
-        "total": 8,
+        "total": 7,
         "page": 1,
         "size": 20
     },
