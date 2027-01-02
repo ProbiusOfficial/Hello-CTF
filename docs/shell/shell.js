@@ -269,6 +269,18 @@
     document.body.appendChild(s);
   }
 
+  /* ---------- 页脚版权年份 ---------- */
+  /* 脚本在 <body> 顶部执行时 <footer> 尚未解析，需等 DOM 就绪后再填充 */
+  function syncCopyrightYear() {
+    const year = String(new Date().getFullYear());
+    document.querySelectorAll("[data-hc-year]").forEach(el => { el.textContent = year; });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", syncCopyrightYear, { once: true });
+  } else {
+    syncCopyrightYear();
+  }
+
   window.Shell = {
     /* 完整外壳：侧边栏 + 项目动态（首页 / 独立页用） */
     mount(opts) {
